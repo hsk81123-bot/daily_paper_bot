@@ -340,6 +340,14 @@
    "date": "2026-11-10",
    "topic": "general"
   },
+  "doi:10.1038/s41467-026-79910-x": {
+   "date": "2026-11-30",
+   "topic": "general"
+  },
+  "doi:10.1038/s41598-026-80575-1": {
+   "date": "2026-11-30",
+   "topic": "modeling"
+  },
   "doi:10.1103/1l87-5hzr": {
    "date": "2026-11-05",
    "topic": "general"
@@ -560,6 +568,10 @@
    "date": "2026-10-31",
    "topic": "modeling"
   },
+  "t:engineeringelectrolyteionsolvationstructuresfornextgenerationbatteries": {
+   "date": "2026-11-30",
+   "topic": "general"
+  },
   "t:engineeringultrathintoughpolymernetworksforstablelithiummetalanodeinterphases": {
    "date": "2026-11-14",
    "topic": "general"
@@ -734,6 +746,10 @@
   },
   "t:physicsinformedlearningofhealthawareequivalentcircuitparameterevolutionforlithiumionbatteries": {
    "date": "2026-10-14",
+   "topic": "modeling"
+  },
+  "t:physicsinformedmultiscalelearningundersparsesupervisionforlithiumionbatterystateofhealthestimation": {
+   "date": "2026-11-30",
    "topic": "modeling"
   },
   "t:piecewisearrheniuslongshorttermmemoryresidualcorrectionmodelingforwholelifestateofhealthestimationandremainingusefullife": {
@@ -3872,6 +3888,60 @@
        "physics.app-ph",
        "physics.ins-det"
       ],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   }
+  },
+  "2026-11-30": {
+   "modeling": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Physics-informed multi-scale learning under sparse supervision for lithium-ion battery state of health estimation",
+      "url": "https://doi.org/10.1038/s41598-026-80575-1",
+      "published": "2026-11-28T00:00:00+00:00",
+      "source": "OpenAlex",
+      "authors": [
+       "胡金杭",
+       "Chang Liu",
+       "Panpan Guo",
+       "Xueting Zheng",
+       "Congyan Chen"
+      ],
+      "abstract": "Capacity-derived state of health (SOH) estimation is essential for lithium-ion battery monitoring but remains challenging under limited reference-capacity measurements. Using the HUST dataset, this study investigates cross-cell SOH estimation under sparse supervision, where numerical SOH labels are available for only a limited number of reference-battery trajectories. We propose a physics-informed multi-scale CNN–LSTM (PI-MSCL) framework integrating multi-scale feature extraction, temporal dependency modeling, masked SOH supervision, and trajectory-level monotonicity and rate-continuity constraints. Experiments across different label budgets demonstrate that PI-MSCL outperforms the compared methods in cross-cell SOH estimation, although accuracy decreases as supervision becomes sparser. With a 20% training-label budget, PI-MSCL achieves a mean absolute error of 1.72% and a root mean square error of 2.95%. Ablation results further confirm the complementary benefits of multi-scale representations and trajectory regularization for estimation accuracy and temporal consistency. These findings demonstrate the potential of PI-MSCL for battery SOH monitoring under sparse numerical supervision.",
+      "venue": "Scientific Reports",
+      "doi": "10.1038/s41598-026-80575-1",
+      "arxiv_id": "",
+      "pdf_url": "",
+      "categories": [],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   },
+   "general": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Engineering electrolyte ion solvation structures for next-generation batteries",
+      "url": "https://doi.org/10.1038/s41467-026-79910-x",
+      "published": "2026-11-28T00:00:00+00:00",
+      "source": "OpenAlex",
+      "authors": [
+       "Hongtao Sun"
+      ],
+      "abstract": "Ion solvation shells govern ion transport, interfacial reactions, and electrolyte stability in batteries. Here, we explore engineering ion solvation structures as a cross-scale design paradigm linking molecular coordination to device performance. This Comment explores unified design principles to enable predictive electrolyte development for fast charging, temperature resilience, and high-voltage operation. Battery performance strongly depends on the solvation structures of mobile ions within electrolytes. Here, the author explores how engineering these structures can guide electrolyte design for fast charging, operation across a wide temperature range and high-voltage stability.",
+      "venue": "Nature Communications",
+      "doi": "10.1038/s41467-026-79910-x",
+      "arxiv_id": "",
+      "pdf_url": "https://www.nature.com/articles/s41467-026-79910-x_reference.pdf",
+      "categories": [],
       "title_ko": "",
       "summary": "",
       "points": [],
