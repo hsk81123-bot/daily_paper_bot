@@ -184,6 +184,14 @@
    "date": "2026-11-27",
    "topic": "general"
   },
+  "arxiv:2611.40689": {
+   "date": "2026-12-01",
+   "topic": "general"
+  },
+  "arxiv:2611.41213": {
+   "date": "2026-12-01",
+   "topic": "modeling"
+  },
   "doi:10.1002/aenm.71710": {
    "date": "2026-10-23",
    "topic": "general"
@@ -468,6 +476,10 @@
    "date": "2026-10-15",
    "topic": "general"
   },
+  "t:anadaptivephysicsguidedframeworkforlithiumionbatterytemperatureforecasting": {
+   "date": "2026-12-01",
+   "topic": "modeling"
+  },
   "t:anempiricalmodelforderivinginformationoniondynamicsfromsrdataviatheconventionalkubotoyabefunctionanalysis": {
    "date": "2026-10-16",
    "topic": "modeling"
@@ -499,6 +511,10 @@
   "t:benchmarkingextendedandunscentedkalmanfiltersforlithiumionbatterystateofchargeestimationagainstaphysicsbasedvirtualcelle": {
    "date": "2026-11-06",
    "topic": "modeling"
+  },
+  "t:closedloopdiscoveryoffluorinatedelectrolyteadditivesforhighvoltagelithiummetalbatterieswithexpertguidedlargelanguagemode": {
+   "date": "2026-12-01",
+   "topic": "general"
   },
   "t:compositiondependentelectrochemicalperformanceofpitchderivedcarbonenhancedsilicongraphitecompositeanodesforlithiumionbat": {
    "date": "2026-10-29",
@@ -3942,6 +3958,67 @@
       "arxiv_id": "",
       "pdf_url": "https://www.nature.com/articles/s41467-026-79910-x_reference.pdf",
       "categories": [],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   }
+  },
+  "2026-12-01": {
+   "modeling": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "An Adaptive Physics-Guided Framework for Lithium-Ion Battery Temperature Forecasting",
+      "url": "https://arxiv.org/abs/2611.41213",
+      "published": "2026-11-30T13:54:25+00:00",
+      "source": "arXiv",
+      "authors": [
+       "Khoa Tran",
+       "Phone Wai Yan Moe",
+       "Tri Le"
+      ],
+      "abstract": "Accurate forecasting of lithium-ion battery temperature is essential for proactive thermal management and safe battery operation. However, existing approaches may inadequately capture historical operating information, inter-variable dependencies, and variations across battery cells. This study proposes an adaptive physics-guided framework for battery surface temperature forecasting. A second-order equivalent circuit model (ECM) with hysteresis and an extended Kalman filter (EKF) estimates the state of charge, polarisation voltages, and hysteresis state. These physically interpretable states complement measured current, voltage, and temperature with historical electrical information. An inverted Transformer (iTransformer) and a gated recurrent unit (GRU) jointly capture inter-variable dependencies and temporal dynamics. Low-rank adaptation (LoRA) enables parameter-efficient online adaptation using only previously observed temperature targets. The framework is evaluated on two experimental datasets comprising LCO and NMC batteries under diverse loading profiles and ambient temperatures from 5 to 45 degrees Celsius. At prediction horizons of 10, 100, and 300 s, the adaptive framework achieves root mean squared errors of 0.0491, 0.1703, and 0.5867 degrees Celsius on the LCO dataset and 0.0065, 0.1037, and 0.2556 degrees Celsius on the NMC dataset, respectively. It significantly outperforms all evaluated learned baselines at all three horizons on the LCO dataset and at the 10 s horizon on the NMC dataset. These findings demonstrate the potential of integrating physics-guided state representation, channel-temporal learning, and online adaptation for battery temperature forecasting.",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2611.41213",
+      "pdf_url": "https://arxiv.org/pdf/2611.41213v1",
+      "categories": [
+       "cs.AI",
+       "cs.LG"
+      ],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   },
+   "general": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Closed-loop discovery of fluorinated electrolyte additives for high-voltage lithium-metal batteries with expert-guided large language models",
+      "url": "https://arxiv.org/abs/2611.40689",
+      "published": "2026-11-30T08:38:16+00:00",
+      "source": "arXiv",
+      "authors": [
+       "Haoxiang Yin",
+       "Liwen Zhang",
+       "Gang Wu",
+       "Lixue Cheng"
+      ],
+      "abstract": "Rising battery demand calls for electrolytes that stabilise lithium-metal anodes and high-voltage cathodes. Additives offer a simple route, yet finding them relies on trial and error. Here we present FLEX, an expert-guided closed loop in which large language models (LLMs) select candidates and explain their choices. Literature-mined fluorinated molecules seeded a space expanded to 24,327 candidates; five LLMs screened it, experts chose molecules to test, and results fed back without retraining. Feedback redirected selection and made explanations more actionable, as rated by experts. Among nine additives, two cyclic anhydrides improved lithium reversibility, protected both electrodes and retained at least 78.9% capacity after 80 cycles at 4.7 V, versus 11.3% for the base electrolyte, and over 92% after 26 pouch-cell cycles. Mechanism analysis linked lithium reversibility more closely to Li+-coordinated reduction potentials than to LUMO energies and distilled two design routes. FLEX shows how a few interpreted experiments can guide additive discovery.",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2611.40689",
+      "pdf_url": "https://arxiv.org/pdf/2611.40689v1",
+      "categories": [
+       "cond-mat.mtrl-sci",
+       "cs.LG"
+      ],
       "title_ko": "",
       "summary": "",
       "points": [],
