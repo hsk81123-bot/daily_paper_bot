@@ -184,6 +184,14 @@
    "date": "2026-11-27",
    "topic": "general"
   },
+  "arxiv:2611.39025": {
+   "date": "2026-12-03",
+   "topic": "modeling"
+  },
+  "arxiv:2611.39921": {
+   "date": "2026-12-03",
+   "topic": "general"
+  },
   "arxiv:2611.40689": {
    "date": "2026-12-01",
    "topic": "general"
@@ -508,6 +516,10 @@
    "date": "2026-11-27",
    "topic": "modeling"
   },
+  "t:batterybufferedsolidstatetransformersforaidatacentersloadsmoothingshafttorsionandfaultridethrough": {
+   "date": "2026-12-03",
+   "topic": "general"
+  },
   "t:benchmarkingextendedandunscentedkalmanfiltersforlithiumionbatterystateofchargeestimationagainstaphysicsbasedvirtualcelle": {
    "date": "2026-11-06",
    "topic": "modeling"
@@ -794,6 +806,10 @@
   },
   "t:robuststateparameterestimationinsecondorderthveninbatteries": {
    "date": "2026-11-13",
+   "topic": "modeling"
+  },
+  "t:rtwmrealtraceworldmodelsformultiuavedgecomputingnetworks": {
+   "date": "2026-12-03",
    "topic": "modeling"
   },
   "t:seievolutiononsiloxeneanodesinsolidandliquidelectrolytesviaanionsievingelectronconductinginterfaciallayer": {
@@ -4018,6 +4034,68 @@
       "categories": [
        "cond-mat.mtrl-sci",
        "cs.LG"
+      ],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   }
+  },
+  "2026-12-03": {
+   "modeling": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "RTWM: Real-Trace World Models for Multi-UAV Edge Computing Networks",
+      "url": "https://arxiv.org/abs/2611.39025",
+      "published": "2026-11-28T18:21:50+00:00",
+      "source": "arXiv",
+      "authors": [
+       "Shengjie Zhong",
+       "Zhongliang Zhao",
+       "Jingxuan Chen",
+       "Xianbin Cao",
+       "Kaiting Zhang",
+       "Dapeng O. Wu",
+       "Tony Q. S. Quek"
+      ],
+      "abstract": "Multi-UAV mobile edge computing couples motion, bandwidth, CPU-frequency, and offloading decisions under stochastic arrivals and per-task deadlines. Because demand and user mobility evolve regardless of fleet actions, online control must separate what cannot be influenced from what can and replan in real time. Existing world-model controllers learn a single action-conditioned transition, spending capacity on exogenous variation that cannot change action rankings, and are usually validated on synthetic demand. This paper presents the real-trace world model (RTWM), a planning framework built around a trace-calibrated factorized world model for deadline-aware UAV edge computing, calibrated on three city-scale traces replayed at 10-minute resolution. Action-free ensembles forecast the demand field and representative-user dynamics; an action-conditioned component propagates service outcomes, queue backlogs, motion, and batteries for all candidate sequences over one shared exogenous rollout; and a reset-mean cross-entropy planner with ensemble-disagreement penalty and terminal value selects an action at every 600 s slot under fixed candidate, horizon, and CEM-iteration budgets. On regular days it has the highest observed mean deadline satisfaction in two of three cities and remains close elsewhere.",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2611.39025",
+      "pdf_url": "https://arxiv.org/pdf/2611.39025v1",
+      "categories": [
+       "cs.DC"
+      ],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   },
+   "general": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Battery-Buffered Solid-State Transformers for AI Data Centers: Load Smoothing, Shaft Torsion and Fault Ride-Through",
+      "url": "https://arxiv.org/abs/2611.39921",
+      "published": "2026-11-29T17:48:43+00:00",
+      "source": "arXiv",
+      "authors": [
+       "Eihab E. E. Ahmed",
+       "Saeed Manshadi"
+      ],
+      "abstract": "AI training campuses threaten grid stability because their fluctuating load can excite the torsional modes of nearby generators, and grid codes now require them to ride through faults. We study a battery energy storage system (BESS) on the 800 V DC bus behind a solid-state transformer (SST) in an electromagnetic transient model. The BESS buffers sub-second fluctuations; the SST imports the filtered IT demand. A 1-s filter cuts the grid power's standard deviation by 67%, its maximum 1-s ramp by 68%, and the first torsional-mode torque by 95%. A BESS at 54% of the IT peak preserves the standard deviation and ramp rate at the point of interconnection but raises torsional torque 3.7 to 5 times over an IT-peak BESS. Ride-through needs a BESS near the IT peak, since the SST blocks its current during the sag. The campus then stays connected at the edge of the ERCOT ride-through envelope.",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2611.39921",
+      "pdf_url": "https://arxiv.org/pdf/2611.39921v1",
+      "categories": [
+       "eess.SY",
+       "math.OC"
       ],
       "title_ko": "",
       "summary": "",
