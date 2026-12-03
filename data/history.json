@@ -388,6 +388,10 @@
    "date": "2026-10-29",
    "topic": "general"
   },
+  "doi:10.1149/1945-7111/aebcb8": {
+   "date": "2026-12-04",
+   "topic": "general"
+  },
   "doi:10.1149/1945-7111/aec04a": {
    "date": "2026-11-12",
    "topic": "modeling"
@@ -398,6 +402,10 @@
   },
   "doi:10.13140/rg.2.2.13155.41763": {
    "date": "2026-11-23",
+   "topic": "modeling"
+  },
+  "doi:10.18618/rep.e202646": {
+   "date": "2026-12-04",
    "topic": "modeling"
   },
   "doi:10.32628/ijsrst13132642": {
@@ -527,6 +535,10 @@
   "t:closedloopdiscoveryoffluorinatedelectrolyteadditivesforhighvoltagelithiummetalbatterieswithexpertguidedlargelanguagemode": {
    "date": "2026-12-01",
    "topic": "general"
+  },
+  "t:comparativeevaluationofkalmanfilteringandsinglediodemodelingforcurrentestimationinasensorlesspvcurvetracer": {
+   "date": "2026-12-04",
+   "topic": "modeling"
   },
   "t:compositiondependentelectrochemicalperformanceofpitchderivedcarbonenhancedsilicongraphitecompositeanodesforlithiumionbat": {
    "date": "2026-10-29",
@@ -786,6 +798,10 @@
   },
   "t:prussianblueandprussianwhitethinfilmelectrodessinglestepelectrodepositionforanodeandcathodeapplications": {
    "date": "2026-10-30",
+   "topic": "general"
+  },
+  "t:quantifyingtheinplanepermeabilityofbatteryelectrodestodeepenthemechanisticunderstandingofelectrolytemotioninducedsaltinh": {
+   "date": "2026-12-04",
    "topic": "general"
   },
   "t:rapiddynamicelectrochemicalimpedancespectroscopyreconstructionoflithiumionbatteriesusinggenerativeadversarialnetwork": {
@@ -4097,6 +4113,63 @@
        "eess.SY",
        "math.OC"
       ],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   }
+  },
+  "2026-12-04": {
+   "modeling": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Comparative Evaluation of Kalman Filtering and Single Diode Modeling for Current Estimation in a Sensorless PV Curve Tracer",
+      "url": "https://doi.org/10.18618/rep.e202646",
+      "published": "2026-12-02T00:00:00+00:00",
+      "source": "OpenAlex",
+      "authors": [
+       "Luis Gustavo Teixeira Campos",
+       "Paulo H. S. Ferreira",
+       "Luis A. G. Lopes",
+       "Victor Pellanda Dardengo",
+       "Heverton Augusto Pereira"
+      ],
+      "abstract": "Photovoltaic I-V curve tracers assess module performance and diagnose faults. Capacitive-load tracers offer a low-cost solution and can eliminate the current sensor by estimating current from voltage measurements. However, the required numerical differentiation amplifies noise, demanding signal processing to reconstruct reliable I-V curves. This paper compares two current-estimation methods for a sensorless PV curve tracer: a Kalman filter that recursively estimates current without prior knowledge of equivalent-circuit-model (ECM) parameters, and a single diode model (SDM) fitting method that estimates parameters from the measured voltage-time response as post-processing. Both methods were first validated using independent laboratory current-probe measurements, then evaluated using tracer voltage data from a commercial PV module under uniform irradiance and partial shading. Under uniform irradiance, the SDM provided the highest accuracy, whereas under partial shading the Kalman filter performed better because the SDM cannot capture bypass-diode effects. These results quantify trade-offs among accuracy, computational complexity, and robustness, guiding the design of low-cost photovoltaic characterization instruments.",
+      "venue": "Eletrônica de Potência",
+      "doi": "10.18618/rep.e202646",
+      "arxiv_id": "",
+      "pdf_url": "",
+      "categories": [],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   },
+   "general": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Quantifying the In-Plane Permeability of Battery Electrodes to Deepen the Mechanistic Understanding of Electrolyte Motion Induced Salt Inhomogeneity",
+      "url": "https://doi.org/10.1149/1945-7111/aebcb8",
+      "published": "2026-12-02T00:00:00+00:00",
+      "source": "OpenAlex",
+      "authors": [
+       "Matthias Fuechsl",
+       "Michael Geserer",
+       "Jonas L. S. Dickmanns",
+       "Hubert Andreas Gasteiger"
+      ],
+      "abstract": "Convective electrolyte transport in lithium-ion batteries during charge/discharge can critically affect their durability. Recently, it was proposed that the preferential in-plane flow of electrolyte through the anode coating leads to electrolyte motion induced salt inhomogeneity (EMSI). However, the assumption of higher anode in-plane permeability remains experimentally unverified. Here, the in-plane permeability of graphite anodes with porosities of ∼40% and ∼31% and NCM111 cathodes with porosities of ∼38% and ∼33% is quantified using a custom flow-cell with diethyl carbonate as probing fluid, spanning nearly two orders of magnitude in permeability (1.7–70 × 10 −16 m 2). Electrode porosity is an effective lever for tuning permeability, enabling a 4-fold decrease for the two graphite electrodes and a 2.4-fold decrease for the two NCM electrodes. Contrary to the expectation from the typical EMSI pattern, the examined graphite anodes exhibit an about one order of magnitude lower permeability than the NCM cathodes at comparable porosity. An analytical model based on percolation theory, incorporating critical pore size determined via mercury intrusion porosimetry as a key descriptor, is reasonably consistent with the experimental data. These results suggest that additional factors, like concentration-dependent electrolyte viscosity, must be considered to fully describe electrolyte transport and the emergence of EMSI.",
+      "venue": "Journal of The Electrochemical Society",
+      "doi": "10.1149/1945-7111/aebcb8",
+      "arxiv_id": "",
+      "pdf_url": "",
+      "categories": [],
       "title_ko": "",
       "summary": "",
       "points": [],
