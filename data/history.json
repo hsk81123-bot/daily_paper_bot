@@ -200,6 +200,14 @@
    "date": "2026-12-01",
    "topic": "modeling"
   },
+  "arxiv:2612.03677": {
+   "date": "2026-12-05",
+   "topic": "modeling"
+  },
+  "arxiv:2612.05305": {
+   "date": "2026-12-05",
+   "topic": "general"
+  },
   "doi:10.1002/aenm.71710": {
    "date": "2026-10-23",
    "topic": "general"
@@ -456,6 +464,10 @@
    "date": "2026-11-12",
    "topic": "general"
   },
+  "t:abragentanautonomousbatteryresearchagentforevidencegroundeddesignandphysicsguidedevaluation": {
+   "date": "2026-12-05",
+   "topic": "general"
+  },
   "t:accessingelectrodeedgesuprightmountingforsitespecificcryogenicatomprobetomographyoflithiumionbatteries": {
    "date": "2026-11-19",
    "topic": "general"
@@ -563,6 +575,10 @@
   "t:covalentbondengineeringstabilizeslayeredoxidecathodesforsodiumionbatteries": {
    "date": "2026-11-06",
    "topic": "general"
+  },
+  "t:cphastcompositionalporthamiltonianworldmodelsforstructureddynamicstransfer": {
+   "date": "2026-12-05",
+   "topic": "modeling"
   },
   "t:crossdatasetassessmentofcathodethermaldescriptorsforwholecellselfheatingkineticsinlithiumionbatteriesonsetreactionmagnit": {
    "date": "2026-10-14",
@@ -4170,6 +4186,69 @@
       "arxiv_id": "",
       "pdf_url": "",
       "categories": [],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   }
+  },
+  "2026-12-05": {
+   "modeling": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "C-PHAST: Compositional Port-Hamiltonian World Models for Structured Dynamics Transfer",
+      "url": "https://arxiv.org/abs/2612.03677",
+      "published": "2026-12-02T11:49:47+00:00",
+      "source": "arXiv",
+      "authors": [
+       "Shubham Bhardwaj",
+       "Chandrajit Bajaj"
+      ],
+      "abstract": "Predicting how a physical system behaves after a structural change, such as wiring a new generator into a power grid or reusing a leg model on another robot, is hard because the proposed configuration has no training data and testing it directly risks failure. We introduce C-PHAST, a compositional port-Hamiltonian world model that separates how components store and dissipate energy from how they interact. Repeated components share one learned local law, while power-preserving interconnections assemble them into new configurations without retraining and infer hidden starting states from partial measurement histories. For known linear systems, we establish when one component's damping drains energy from another and when an existing sensor improves estimation of a hidden state elsewhere. We also derive error margins under which predictions certify which of two proposed configurations scores better. Across microgrid reconfiguration, partial-sensing forecasting, and zero-shot quadruped transfer, C-PHAST outperforms compositional and black-box baselines. On real Boston Dynamics Spot recordings, a compact composed model matches far larger unconstrained world models on battery-cost movement selection. Probing those exact trained models without refitting exposes what trajectory replay conceals. Unconstrained baselines fit gait correlations and break under direct torque, coasting, or payload changes, whereas C-PHAST learns causal mechanics that stay passive, equivariant, and physically editable without retraining.",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.03677",
+      "pdf_url": "https://arxiv.org/pdf/2612.03677v1",
+      "categories": [
+       "cs.LG",
+       "cs.AI",
+       "cs.RO",
+       "eess.SY"
+      ],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   },
+   "general": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "ABRAgent: An Autonomous Battery Research Agent for Evidence-Grounded Design and Physics-Guided Evaluation",
+      "url": "https://arxiv.org/abs/2612.05305",
+      "published": "2026-12-03T00:00:00+00:00",
+      "source": "arXiv",
+      "authors": [
+       "Yingying Wu",
+       "Kaiquan Hu",
+       "Bingyu Cao",
+       "Zishan Zhao",
+       "Changyi Ma",
+       "Xuan Song"
+      ],
+      "abstract": "Battery design depends on combining material properties, electrode and electrolyte selections, and cell-level constraints that are rarely reported under the same testing conditions. Here we introduce the Autonomous Battery Research Agent (ABRAgent), a workflow that extracts structured literature records, retrieves relevant evidence, drafts and audits cell-level proposals, and pairs each design rationale with the experiments still needed to test it. We demonstrate the knowledge-preparation pipeline on an archive of 242 bibliographic entries. In a high-energy lithium-metal design task, independent review caught evidence imported from mismatched chemistries and removed an unsupported specific-energy claim, while keeping the proposed cell configuration and its unresolved cycling question intact. For discharge evaluation, a dual-electrode single-particle-model physics-informed neural network (SPM-PINN) runs on a registered graphite-silicon/NMC811 parameterization. Across three particle radii at 1C, the surrogate agrees with a finite-volume reference to within 32.9 to 88.7 mV in root-mean-square voltage and 1.85 to 6.11% in converted cell specific energy. Finally, five archived tasks, including a cobalt-free Li-rich cathode study, show how material hypotheses are structured into controlled experimental plans. Together, these results show how traceable proposals and independent review can support battery design while keeping the boundaries of physical models, literature evidence, and planned tests explicit.",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.05305",
+      "pdf_url": "https://arxiv.org/pdf/2612.05305v1",
+      "categories": [
+       "cs.CE"
+      ],
       "title_ko": "",
       "summary": "",
       "points": [],
