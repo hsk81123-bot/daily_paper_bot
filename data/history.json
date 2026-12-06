@@ -364,6 +364,10 @@
    "date": "2026-11-10",
    "topic": "general"
   },
+  "doi:10.1038/s41467-026-79864-0": {
+   "date": "2026-12-06",
+   "topic": "general"
+  },
   "doi:10.1038/s41467-026-79910-x": {
    "date": "2026-11-30",
    "topic": "general"
@@ -432,6 +436,10 @@
    "date": "2026-10-14",
    "topic": "general"
   },
+  "doi:10.3390/batteries12120529": {
+   "date": "2026-12-06",
+   "topic": "modeling"
+  },
   "doi:10.3390/cleantechnol8060194": {
    "date": "2026-11-20",
    "topic": "general"
@@ -483,6 +491,10 @@
   "t:adaptivereliabilityreservesforresidentialbatteryfleets": {
    "date": "2026-11-27",
    "topic": "general"
+  },
+  "t:adatadrivenoptimizationframeworkforstateofhealthestimationoflithiumionbatteriesusingfactoryprovidedindustrialagingdata": {
+   "date": "2026-12-06",
+   "topic": "modeling"
   },
   "t:advancingsulfideelectrolytesiliconbasedanodesystemsinallsolidstatebatteriesinterfacestabilitydesignandperspectives": {
    "date": "2026-10-14",
@@ -811,6 +823,10 @@
   "t:piecewisearrheniuslongshorttermmemoryresidualcorrectionmodelingforwholelifestateofhealthestimationandremainingusefullife": {
    "date": "2026-10-15",
    "topic": "modeling"
+  },
+  "t:probingthedualeffectofpolyfluoroalkanesinfluorinatedpolymerbasedquasisolidstateelectrolytesforhighvoltagelithiumbatterie": {
+   "date": "2026-12-06",
+   "topic": "general"
   },
   "t:prussianblueandprussianwhitethinfilmelectrodessinglestepelectrodepositionforanodeandcathodeapplications": {
    "date": "2026-10-30",
@@ -4249,6 +4265,67 @@
       "categories": [
        "cs.CE"
       ],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   }
+  },
+  "2026-12-06": {
+   "modeling": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "A Data-Driven Optimization Framework for State of Health Estimation of Lithium-Ion Batteries Using Factory-Provided Industrial Aging Data",
+      "url": "https://doi.org/10.3390/batteries12120529",
+      "published": "2026-12-03T00:00:00+00:00",
+      "source": "OpenAlex",
+      "authors": [
+       "Nisanur Yıldıran",
+       "Ozan Akdağ",
+       "Yunus Santur",
+       "Teoman Karadağ",
+       "Mahmut Şamil Kaya",
+       "Muhammed Yıldırım"
+      ],
+      "abstract": "Three metaheuristics, Artificial Rabbits Optimization (ARO), the bat algorithm (BAT) and the whale optimization algorithm (WOA), were compared as optimizers of linear and Gaussian state of health (SoH) models for lithium-ion batteries (LIBs); the ARO-linear combination gave the lowest errors. Safe LIB operation and second-life use depend on accurate SoH estimation, yet most data-driven models rely on public datasets rather than industrial test data. Manufacturer-supplied cycle-aging data from one ASPİLSAN INR18650A28 cell, cycled at 23 °C with constant current–constant voltage (CC-CV) charging at 0.5C and 1C discharge, were split chronologically into 700 training and 300 test cycles. From incremental capacity (IC) curves and discharge profiles, seven electrochemical, time-based and energy-based health features (HFs) were extracted. Over 20 independent runs, the ARO-linear model’s test mean absolute error (MAE), root mean square error (RMSE) and coefficient of determination (R2) averaged 0.36502%, 0.49574% and 0.98206, respectively.",
+      "venue": "Batteries",
+      "doi": "10.3390/batteries12120529",
+      "arxiv_id": "",
+      "pdf_url": "",
+      "categories": [],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   },
+   "general": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Probing the dual effect of polyfluoroalkanes in fluorinated polymer-based quasi-solid-state electrolytes for high-voltage lithium batteries",
+      "url": "https://doi.org/10.1038/s41467-026-79864-0",
+      "published": "2026-12-04T00:00:00+00:00",
+      "source": "OpenAlex",
+      "authors": [
+       "Peiying Li",
+       "Wenjing Tang",
+       "Zeyu Zhang",
+       "Jiaheng Hou",
+       "Xue Wang",
+       "Wei Xu",
+       "Weidong Zhou"
+      ],
+      "abstract": "In situ solidified polymer electrolytes are considered a feasible approach for achieving solid-state batteries, but are still limited by their low oxidation voltage and poor conductivity. Here, to enhance the antioxidant capacity and improve the ionic conductivity, we copolymerize carbonate-containing acrylates with polyfluoroalkane-containing acrylate. Polyfluoroalkane is demonstrated to has intramolecular dipole attraction with carbonate-acrylates segments, but show expulsion to solvent and cause local solvent aggregation in quasi-solid-state electrolytes. Polyfluoroalkane-acrylate content is optimized at 30 mol%, which raises the ionic conductivity to 2 and 3.7 times of polyfluoroalkane-free polymers at 25 and −30 o C. The polyfluoroalkane also strengthens the oxidation resistance and passivates the negative electrode. With these copolymer-composed quasi-solid-state electrolytes, both LiNi 0.85 Co 0.075 Mn 0.075 O 2 and LiNi 0.5 Mn 1.5 O 4 with 4.3 V and 4.9 V cutoffs, respectively, show stable cycling, as well as a capacity retention of ⁓70% at −30 o C and 0.1 C, giving a comprehensive understanding of polyfluoroalkane and an effective way to improve the low temperature performance of quasi-solid-state batteries.",
+      "venue": "Nature Communications",
+      "doi": "10.1038/s41467-026-79864-0",
+      "arxiv_id": "",
+      "pdf_url": "",
+      "categories": [],
       "title_ko": "",
       "summary": "",
       "points": [],
