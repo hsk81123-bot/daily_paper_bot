@@ -8,6 +8,14 @@
    "date": "2026-11-29",
    "topic": "modeling"
   },
+  "arxiv:2601.05179": {
+   "date": "2026-12-07",
+   "topic": "modeling"
+  },
+  "arxiv:2602.10236": {
+   "date": "2026-12-07",
+   "topic": "general"
+  },
   "arxiv:2609.40092": {
    "date": "2026-10-14",
    "topic": "modeling"
@@ -568,6 +576,10 @@
    "date": "2026-10-29",
    "topic": "general"
   },
+  "t:computationaldiscoveryofcathodematerialsforrechargeableaqueouszincionbatteries": {
+   "date": "2026-12-07",
+   "topic": "general"
+  },
   "t:computationalscreeningofamorphouslithiumtrivalentmetalchloridesolidstateelectrolytes": {
    "date": "2026-10-28",
    "topic": "general"
@@ -871,6 +883,10 @@
   "t:siliconbasedanodesforlithiumandsodiumionbatteriesnanoparticledesigncompositeengineeringfailuremechanismsandpracticalchal": {
    "date": "2026-10-19",
    "topic": "general"
+  },
+  "t:simultaneousmultimodaloperandoimaginglinkslocalelectricalmechanicalandmorphologicalresponsetoorganicelectrochemicaltrans": {
+   "date": "2026-12-07",
+   "topic": "modeling"
   },
   "t:singlecyclebatteryremainingusefullifepredictionwithcompressedcontinuouswaveletfeaturesanddeepneuralnetworks": {
    "date": "2026-10-28",
@@ -4325,6 +4341,66 @@
       "doi": "10.1038/s41467-026-79864-0",
       "arxiv_id": "",
       "pdf_url": "",
+      "categories": [],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   }
+  },
+  "2026-12-07": {
+   "modeling": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Simultaneous Multimodal Operando Imaging Links Local Electrical, Mechanical, and Morphological Response to Organic Electrochemical Transistor Operation",
+      "url": "https://arxiv.org/abs/2601.05179",
+      "published": "2026-12-04T00:00:00+00:00",
+      "source": "OpenAlex",
+      "authors": [
+       "Shubham Tanwar",
+       "Han-Yan Wu",
+       "C.-L. Yang",
+       "Rubén Millán‐Solsona",
+       "Simone Fabiano",
+       "Adrica Kyndiah",
+       "Gabriel Gomila"
+      ],
+      "abstract": "Organic mixed ionic-electronic conductors (OMIECs) couple mobile ions, electronic charge carriers, and polymer structure, producing coupled electrical, mechanical, and morphological responses that govern organic electrochemical transistor (OECT) operation. However, existing operando approaches rarely access these responses simultaneously, leaving the connection between local electrochemical evolution and global device response poorly understood. Here, we present a framework based on in-liquid scanning dielectric microscopy (SDM) for multimodal operando mapping of OMIECs. Using the electrochemically robust ladder polymer poly(benzimidazobenzophenanthroline) (BBL), we show that the OECT transfer characteristics encode spatially localized electrochemical transitions with distinct multimodal signatures across source, channel, and drain. The correspondence between local SDM response and global device characteristics persists across variations in probing frequency, tip-sample separation, and instrumental scaling factors, suggesting that the local dielectric response and macroscopic transport are coupled through the same underlying electrochemical evolution of BBL under the investigated conditions. An equivalent-circuit model connects local responses to material, interfacial, and geometric parameters. Comparison across NaCl, NH4Cl, and ion-poor electrolytes reveals that electrolyte chemistry alters the relationship between electrical and mechanical responses. Ammonium ions reduce effective interfacial coupling at high doping and suppress the mechanical signature of the overdoped insulating state, producing distinct transfer-curve behavior. These results establish multimodal SDM as an operando approach for assessing local-to-global correspondence during OMIEC operation and interpreting deviations in other systems.",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2601.05179",
+      "pdf_url": "https://arxiv.org/pdf/2601.05179",
+      "categories": [],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   },
+   "general": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Computational Discovery of Cathode Materials for Rechargeable Aqueous Zinc-Ion Batteries",
+      "url": "https://arxiv.org/abs/2602.10236",
+      "published": "2026-12-04T00:00:00+00:00",
+      "source": "OpenAlex",
+      "authors": [
+       "Caio M. Miliante",
+       "Yuzhen Deng",
+       "Brian D. Adams",
+       "Drew Higgins",
+       "Oleg Rubel"
+      ],
+      "abstract": "Rechargeable aqueous zinc-ion batteries (RAZIBs) attract considerable scientific and commercial interest for deployment in grid-scale energy storage due to higher safety and lower manufacturing cost when compared to lithium-ion batteries. However, currently studied cathode materials suffer from severe capacity fade when cycling at rates appropriate for grid-scale applications (<C/2), which hampers the commercialization of RAZIBs. To address the present limitation on cathode material availability, more than 2000 previously synthesized oxides, chalcogenides, Prussian blue analogues, and polyanion materials were computationally screened for the discovery of highly stable RAZIB cathode materials. The structural, electrochemical, and chemical properties of the materials were respectively evaluated through an investigation of the available Zn2+ percolation paths in the crystal structure, the stability of the material in aqueous media under RAZIB operation conditions, and the attained transition metal oxidation state during cycling. The transition metal oxidation state and intercalating ion coordination environment were determined to govern the magnitude of the calculated Zn2+ intercalation potential, with this finding being useful to guide the development of batteries with high operating voltages. Additionally, the bonding character of Fe−O bonds was contrasted between olivine-FePO4 and α-FePO4. The latter material was successfully synthesized but was found to be electrochemically inactive as a cathode for RAZIBs. Finally, three previously synthesized materials, but unexplored as cathodes for RAZIBs (CaFe5P5O22, RbV(PO4)2, and Mo2P2O11), were identified to have high Zn2+ (de)intercalation potential, electrochemical stability, theoretical gravimetric capacity, and energy density, and are proposed here for further experimental testing. Overall, the results presented in this study present a guide for the experimental development of stable next-generation cathode materials for RAZIBs, and help expedite the establishment of RAZIB as a commercially viable technology for grid-scale energy storage.",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2602.10236",
+      "pdf_url": "https://arxiv.org/pdf/2602.10236",
       "categories": [],
       "title_ko": "",
       "summary": "",
