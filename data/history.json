@@ -476,9 +476,17 @@
    "date": "2026-11-06",
    "topic": "modeling"
   },
+  "doi:10.5281/zenodo.24904373": {
+   "date": "2026-12-08",
+   "topic": "general"
+  },
   "doi:10.54254/2755-2721/2027.md38851": {
    "date": "2026-11-12",
    "topic": "general"
+  },
+  "doi:10.65148/ecn/2026023": {
+   "date": "2026-12-08",
+   "topic": "modeling"
   },
   "t:abragentanautonomousbatteryresearchagentforevidencegroundeddesignandphysicsguidedevaluation": {
    "date": "2026-12-05",
@@ -860,6 +868,10 @@
    "date": "2026-10-25",
    "topic": "modeling"
   },
+  "t:reliabilityawareadaptivestatespacemodelingforekfbasedsocestimationinpvbess": {
+   "date": "2026-12-08",
+   "topic": "modeling"
+  },
   "t:robuststateofhealthestimationforlithiumionbatteriesunderstochasticloadingaphysicsinformedbayesiancontinuoustimeapproach": {
    "date": "2026-10-14",
    "topic": "modeling"
@@ -891,6 +903,10 @@
   "t:singlecyclebatteryremainingusefullifepredictionwithcompressedcontinuouswaveletfeaturesanddeepneuralnetworks": {
    "date": "2026-10-28",
    "topic": "modeling"
+  },
+  "t:sodiumionbatteriesascomplementaryalternativestolithiumionbatteriesmaterialsperformanceandchallenges": {
+   "date": "2026-12-08",
+   "topic": "general"
   },
   "t:spacechargelayerandfacilehaliderearrangementenablefastlithiumiontransportathalidesolidelectrolyteinterfaces": {
    "date": "2026-10-14",
@@ -4401,6 +4417,56 @@
       "doi": "",
       "arxiv_id": "2602.10236",
       "pdf_url": "https://arxiv.org/pdf/2602.10236",
+      "categories": [],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   }
+  },
+  "2026-12-08": {
+   "modeling": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Reliability Aware Adaptive State Space Modeling for EKF Based SOC Estimation in PV-BESS",
+      "url": "https://doi.org/10.65148/ecn/2026023",
+      "published": "2026-12-05T00:00:00+00:00",
+      "source": "OpenAlex",
+      "authors": [
+       "Ray-I Chang"
+      ],
+      "abstract": "The PV-BESS system is operated under uncertainties resulting from dynamic solar radiation and environmental conditions, and accurate state-of-charge (SOC) estimation is crucial for the reliable operation of the photovoltaic battery energy storage system. The current extended Kalman filter (EKF) based solutions are generally based on simplified battery models, and on fixed model parameters, which do not capture the battery's weather-dependent characteristics and measurement uncertainty. The base study showed that temperature, solar irradiance, and humidity were able to be modeled as part of the state space of the battery model, which led to better SOC estimation during the charging phase. This study, however, did not explicitly consider the reliability of individual measurements, and the formulation depended on pre-defined empirical functions. This paper presents a reliability-aware adaptive state-space solution for robust estimation of the SOC in PV-BESS using an EKF. The scheme proposed combines the electrical characteristics of the battery and environmental information, and dynamically weights the contribution of the measurements based on the reliability of the information measured. A state space adaptive formulation is designed to enhance the robustness of the system to weather variations, sensor uncertainties and mismatch while retaining the minimum computational burden. The framework is tested by the PV-BESS data collected in the laboratory under various charging and discharging conditions. SOC tracking error, RMSE, variability, and robustness are used to compare with the conventional battery models based on EKF. The proposed SOC estimation framework will be more stable and reliable under realistic PV-BESS operating conditions.",
+      "venue": "Elaris Computing Nexus",
+      "doi": "10.65148/ecn/2026023",
+      "arxiv_id": "",
+      "pdf_url": "https://elarispublications.com/journals/ecn/ecn_pdf/2026/ECN2026023.pdf",
+      "categories": [],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   },
+   "general": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Sodium-ion Batteries as Complementary Alternatives to Lithium-ion Batteries: Materials, Performance, and Challenges",
+      "url": "https://doi.org/10.5281/zenodo.24904373",
+      "published": "2026-12-06T00:00:00+00:00",
+      "source": "OpenAlex",
+      "authors": [
+       "Obinna Chuks Muonanu"
+      ],
+      "abstract": "This mini-review examines sodium-ion batteries (SIBs) as a complementary alternative to lithium-ion batteries (LIBs) rather than a replacement for them. Because SIBs work on nearly the same electrochemical principles as LIBs and can be made on existing lithium-ion production lines, they offer a practical way to reduce dependence on scarce lithium and cobalt. The review first explains how SIBs operate and then discusses the main electrode materials, including layered transition-metal oxide, polyanionic and prussian blue analogue cathodes, and hard carbon anodes. It then covers electrolyte systems, from carbonate and ether-based liquids to aqueous and solid-state electrolytes, and shows how the larger, weakly solvating Na ions changes electrolyte design. A comparison with LIBs in energy density, low-temperature performance, safety, cost and cycle life shows that SIBs fall short of high-energy LIBs but come close to lithium iron phosphate cells. Their advantages in cold weather, safety, and cost depend strongly on cell design. Remaining challenges include first-cycle sodium loss, unstable electrode interphases, air-sensitive cathodes and safety at full cell scale. The review concludes that SIBs are best suited to stationary storage, small vehicles and cold climates, where low cost and secure raw material supply matter more than maximum energy density.",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.24904373",
+      "arxiv_id": "",
+      "pdf_url": "",
       "categories": [],
       "title_ko": "",
       "summary": "",
