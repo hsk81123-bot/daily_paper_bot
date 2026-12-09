@@ -216,6 +216,14 @@
    "date": "2026-12-05",
    "topic": "general"
   },
+  "arxiv:2612.09268": {
+   "date": "2026-12-09",
+   "topic": "general"
+  },
+  "arxiv:2612.10376": {
+   "date": "2026-12-09",
+   "topic": "modeling"
+  },
   "doi:10.1002/aenm.71710": {
    "date": "2026-10-23",
    "topic": "general"
@@ -732,6 +740,10 @@
    "date": "2026-11-23",
    "topic": "modeling"
   },
+  "t:impactofrenewableenergypenetrationondatacenterreliabilityacoupledelectricalandthermalsimulationframework": {
+   "date": "2026-12-09",
+   "topic": "modeling"
+  },
   "t:improvedsingleinputspacevectorfordcbiasedsinusoidalcurrentcontrolinbatterycyclers": {
    "date": "2026-11-15",
    "topic": "general"
@@ -763,6 +775,10 @@
   "t:llmassistedoptimizationforsimulationbasedredesign": {
    "date": "2026-11-01",
    "topic": "modeling"
+  },
+  "t:machinelearnedmoleculardynamicsrevealstemperaturedependentsolidelectrolyteinterphasechemistryonlithiummetal": {
+   "date": "2026-12-09",
+   "topic": "general"
   },
   "t:maplesecmobilityawarepartitionedlanguagemodelengineforroamingiotsecurity": {
    "date": "2026-10-30",
@@ -4468,6 +4484,71 @@
       "arxiv_id": "",
       "pdf_url": "",
       "categories": [],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   }
+  },
+  "2026-12-09": {
+   "modeling": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Impact of Renewable Energy Penetration on Data Center Reliability: A Coupled Electrical and Thermal Simulation Framework",
+      "url": "https://arxiv.org/abs/2612.10376",
+      "published": "2026-12-07T05:37:11+00:00",
+      "source": "arXiv",
+      "authors": [
+       "Mariamawit Gashahun Arega",
+       "Jesse Thornburg",
+       "Chisom Ogbogu"
+      ],
+      "abstract": "As power grids displace synchronous generation with inverter-based renewables, system inertia falls and frequency becomes harder to regulate, posing a reliability risk to mission-critical infrastructure such as data centers whose cooling depends on uninterrupted supply. This paper presents a unified MATLAB/Simulink framework that couples an inertia-dependent grid model to an actively-managed data center, linking grid-side frequency dynamics to facility-side electrical backup logic and first-order cooling thermal dynamics. Renewable penetration is modeled by generation substitution: total installed capacity is held fixed while renewable capacity replaces conventional capacity, and the system inertia constant is scaled down with the remaining synchronous generation through a reduced-order relation. The framework is exercised deterministically and then through a Monte Carlo sensitivity analysis of 50 independent stochastic realizations at each of nine penetration levels from 5% to 90%, over a 300-second horizon. The results reveal a sharp, monotonic reliability transition governed by inertia: thermal failure, defined by the ASHRAE 40°C Class A2 limit, never occurs at or below 50% penetration, rises through a transition band (30% failure probability at 55%, 58% at 60%), and saturates near certainty beyond 70%, with peak temperature increasing and becoming more variable. The three-stage backup architecture (10 MW/100 kWh battery bridge, 20 MW standby generator, grid) survives individual disturbances, but under low inertia the cooling system cannot dissipate the accumulated heat between repeated events. These findings quantify a concrete penetration threshold for data center reliability and motivate coordinated grid-and-facility planning in markets pursuing aggressive renewable targets.",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.10376",
+      "pdf_url": "https://arxiv.org/pdf/2612.10376v1",
+      "categories": [
+       "eess.SY"
+      ],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   },
+   "general": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Machine-Learned Molecular Dynamics Reveals Temperature-Dependent Solid Electrolyte Interphase Chemistry on Lithium Metal",
+      "url": "https://arxiv.org/abs/2612.09268",
+      "published": "2026-12-06T00:30:02+00:00",
+      "source": "arXiv",
+      "authors": [
+       "Abibat Adekoya-Olowofela",
+       "Sukriti Manna",
+       "Shola Folarin",
+       "Mikhail Trought",
+       "Benjamin Emley",
+       "Ann Straccia",
+       "Xueping Qin",
+       "Avinesh Ojha",
+       "Subramanian K. R. S. Sankaranarayanan"
+      ],
+      "abstract": "Solid electrolyte interphase (SEI) formation governs the performance and cycle life of lithium-metal batteries, yet its coupled chemical and structural evolution remains difficult to resolve at the atomic scale. Here, we use reactive molecular dynamics driven by a Multi-Atomic Cluster Expansion (MACE) foundation model fine-tuned on a targeted first-principles reference dataset to investigate spontaneous early-stage SEI formation on Li(001) in contact with an equimolar ethylene carbonate/dimethyl carbonate (EC/DMC) electrolyte. Simulations spanning 120 ps at 298.15, 318.15, and 333.15 K, with three independent trajectories per temperature, capture competing decomposition reactions without prescribing reaction pathways. EC is preferentially consumed, yielding a carbonate-rich interphase dominated by Li2CO3 alongside EC- and DMC-derived organic carbonates, with concurrent C2H4 evolution consistent with two-electron EC ring-opening reduction. Elevated temperature enhances radical, gaseous, and DMC-derived product populations while retaining broadly similar dominant product families. Despite these compositional changes, the first-shell Li-O and Li-C coordination numbers remain comparatively insensitive to temperature, whereas Li-Li coordination number increases from 4.26 at 298.15 K to 4.97 at 333.15 K. The progressive slowing of electrolyte decomposition and metallic-lithium consumption indicates the onset of interfacial passivation. These findings connect electrolyte decomposition chemistry with the emerging local structure and passivating behavior of the SEI, demonstrating the potential of fine-tuned foundation models for resolving the collective evolution of reactive nanoscale interfaces beyond the length and time scales routinely accessible to first-principles molecular dynamics.",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.09268",
+      "pdf_url": "https://arxiv.org/pdf/2612.09268v1",
+      "categories": [
+       "cond-mat.mtrl-sci",
+       "physics.chem-ph"
+      ],
       "title_ko": "",
       "summary": "",
       "points": [],
