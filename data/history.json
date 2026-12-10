@@ -408,6 +408,10 @@
    "date": "2026-10-17",
    "topic": "general"
   },
+  "doi:10.1149/1945-7111/aeb766": {
+   "date": "2026-12-10",
+   "topic": "general"
+  },
   "doi:10.1149/1945-7111/aeba1e": {
    "date": "2026-10-29",
    "topic": "modeling"
@@ -506,6 +510,10 @@
   },
   "t:accuratemodelingoftheelectrothermalstabilityboundaryinpowermosfetswithoutinternaldeviceparameters": {
    "date": "2026-11-16",
+   "topic": "modeling"
+  },
+  "t:acomprehensivereviewofbatterymanagementsystemsforelectricvehiclesstateofchargeestimationstateofhealthmonitoringandtherma": {
+   "date": "2026-12-10",
    "topic": "modeling"
   },
   "t:acomprehensivereviewofsupercapacitormodellingandsocsohandrulestimationtechniquesforenergymanagementsystems": {
@@ -838,6 +846,10 @@
   },
   "t:optimalperformanceofdrivendissipativemanybodyquantumbatteriesbeyondcompletenonreciprocity": {
    "date": "2026-11-11",
+   "topic": "general"
+  },
+  "t:partiimatchedasymptoticsanalysisforalithiumionbatterywithatornnegativeelectrodetabelucidatingtheimpactoffreeelectrolyter": {
+   "date": "2026-12-10",
    "topic": "general"
   },
   "t:physicsbasedmodelingandvalidationofacommercialgraphitelithiummanganeseironphosphatecylindricalcellbasedonteardownderived": {
@@ -4549,6 +4561,59 @@
        "cond-mat.mtrl-sci",
        "physics.chem-ph"
       ],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   }
+  },
+  "2026-12-10": {
+   "modeling": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "A Comprehensive Review of Battery Management Systems for Electric Vehicles: State-of-Charge Estimation, State-of-Health Monitoring, and Thermal Safety",
+      "url": "https://journal.ijresm.com/index.php/ijresm/article/view/3575",
+      "published": "2026-12-08T00:00:00+00:00",
+      "source": "OpenAlex",
+      "authors": [
+       "Punam Kamble",
+       "Mukesh Kumawat",
+       "Munna Kumar"
+      ],
+      "abstract": "Battery management systems (BMSs) are essential for the safe, reliable, and efficient operation of lithium-ion batteries in electric vehicles (EVs). Their principal responsibilities include cell-voltage and temperature monitoring, state-of-charge (SOC) estimation, state-of-health (SOH) assessment, power-limit calculation, cell balancing, thermal control, and fault protection. This review synthesizes representative journal literature on electrochemical and equivalent-circuit modelling, coulomb counting, open-circuit-voltage methods, Kalman-filter-based observers, data-driven estimation, battery thermal management, and safety diagnostics. The review compares methods in terms of accuracy, computational burden, calibration needs, robustness to temperature and aging, and suitability for embedded implementation. A unified BMS architecture and an integrated monitoring workflow are proposed to show how sensing, estimation, thermal management, and protection interact. Illustrative equations and synthetic plots are included to demonstrate how such a framework may be evaluated; they are not claimed as experimental results. The review identifies persistent challenges involving sensor bias, parameter drift, limited aged-cell datasets, transferability of machine-learning models, thermal propagation, and validation under real driving cycles. Hybrid physics-informed and data-driven estimators, uncertainty-aware diagnostics, distributed sensing, and predictive thermal control are promising directions, provided they are validated against traceable experimental data and implemented with functional-safety constraints.",
+      "venue": "International Journal of Research in Engineering Science and Management",
+      "doi": "",
+      "arxiv_id": "",
+      "pdf_url": "",
+      "categories": [],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   },
+   "general": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Part II. Matched Asymptotics Analysis for a Lithium-Ion Battery with a Torn Negative-Electrode Tab Elucidating the Impact of Free-Electrolyte Reservoirs on Lithium Plating Initiation During Discharge",
+      "url": "https://doi.org/10.1149/1945-7111/aeb766",
+      "published": "2026-12-08T00:00:00+00:00",
+      "source": "OpenAlex",
+      "authors": [
+       "Daniel R. Baker",
+       "Mark W. Verbrugge"
+      ],
+      "abstract": "In Part I of this work [J. Electrochem. Soc., 173 100506 (2026).], a perturbation analysis was introduced to describe how lithium plating can occur during discharge in a two-cell stack featuring a broken negative-electrode tab. Assuming a large electrolyte reservoir adjacent to the cell stack, we demonstrated that current flows through the reservoir from the functioning cell into the tab-compromised cell, leading to plating during cell discharge. Because this reservoir also supplies excess electrolyte over the battery’s operational life, which can be consumed over time if there is electrolyte decomposition upon cell cycling, its thickness represents a key design parameter. In this work, matched asymptotic expansions are employed to determine how small the reservoir thickness must be to hinder current flow and delay the onset of plating following a tab failure. Our results indicate that preventing plating during discharge of a cell with a torn negative-electrode tab requires a reservoir thickness so small that it precludes maintaining any significant supply of excess electrolyte, leading to so-called dry-cell constructions.",
+      "venue": "Journal of The Electrochemical Society",
+      "doi": "10.1149/1945-7111/aeb766",
+      "arxiv_id": "",
+      "pdf_url": "https://iopscience.iop.org/article/10.1149/1945-7111/aeb766/pdf",
+      "categories": [],
       "title_ko": "",
       "summary": "",
       "points": [],
