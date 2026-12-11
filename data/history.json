@@ -224,6 +224,14 @@
    "date": "2026-12-09",
    "topic": "modeling"
   },
+  "arxiv:2612.12839": {
+   "date": "2026-12-11",
+   "topic": "general"
+  },
+  "arxiv:2612.17076": {
+   "date": "2026-12-11",
+   "topic": "modeling"
+  },
   "doi:10.1002/aenm.71710": {
    "date": "2026-10-23",
    "topic": "general"
@@ -507,6 +515,10 @@
   "t:accessingelectrodeedgesuprightmountingforsitespecificcryogenicatomprobetomographyoflithiumionbatteries": {
    "date": "2026-11-19",
    "topic": "general"
+  },
+  "t:accuratebatteryhealthestimationwithuncertaintyawareness": {
+   "date": "2026-12-11",
+   "topic": "modeling"
   },
   "t:accuratemodelingoftheelectrothermalstabilityboundaryinpowermosfetswithoutinternaldeviceparameters": {
    "date": "2026-11-16",
@@ -975,6 +987,10 @@
   "t:tokenizingbatterydegradationaphysicsinformedanduncertaintyawareframeworkforstateofhealthestimation": {
    "date": "2026-10-14",
    "topic": "modeling"
+  },
+  "t:ultrahighcapacityandstablecathodesforsodiumionbatteriesdiscoveredbylifecycleawareactivelearning": {
+   "date": "2026-12-11",
+   "topic": "general"
   },
   "t:ultralowdepositionpotentialandantisiteboosteddiffusivityofli3ga2anodeforallsolidstatebatteries": {
    "date": "2026-11-02",
@@ -4614,6 +4630,76 @@
       "arxiv_id": "",
       "pdf_url": "https://iopscience.iop.org/article/10.1149/1945-7111/aeb766/pdf",
       "categories": [],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   }
+  },
+  "2026-12-11": {
+   "modeling": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Accurate Battery Health Estimation with Uncertainty Awareness",
+      "url": "https://arxiv.org/abs/2612.17076",
+      "published": "2026-12-10T16:49:45+00:00",
+      "source": "arXiv",
+      "authors": [
+       "Amira Bellali",
+       "Mamadou Keita",
+       "Abdessamad AitElCadi",
+       "Mohamed Amine Boudia",
+       "Smail Niar",
+       "Hamza Ouarnoughi"
+      ],
+      "abstract": "Lithium-ion batteries are central to the electrification of transportation, making reliable State-of-Health (SOH) monitoring an economic and safety imperative for electric-vehicle Battery Management Systems (BMS). However, SOH estimation remains challenging due to limited validation on heterogeneous data, difficulty capturing both local patterns and long-term degradation dependencies, and the lack of reliable uncertainty estimates. We propose BEM-SOH, a bidirectional evidential Mamba network that combines multi-scale convolutions, a bidirectional Mamba encoder, attention pooling, and an evidential regression head to estimate SOH together with aleatoric and epistemic uncertainty. Post-hoc isotonic calibration improves the reliability of the resulting prediction intervals. On the MIT- Stanford dataset, BEM-SOH achieves 0.0917% MAE and an R-squared of 0.9986, while calibration reduces interval width by 77% at 0.9109 PICP. With 1.12M parameters and millisecond batched inference, BEM-SOH provides an accurate, efficient, and uncertainty-aware solution for cloud-side and BMS-gateway applications.",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.17076",
+      "pdf_url": "https://arxiv.org/pdf/2612.17076v1",
+      "categories": [
+       "cs.AI",
+       "eess.SP"
+      ],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   },
+   "general": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Ultra-high-capacity and Stable Cathodes for Sodium-ion Batteries Discovered by Lifecycle-aware Active Learning",
+      "url": "https://arxiv.org/abs/2612.12839",
+      "published": "2026-12-08T09:56:38+00:00",
+      "source": "arXiv",
+      "authors": [
+       "Xuyu Dong",
+       "Biao Ran",
+       "Ye Wei",
+       "Yi Zhong",
+       "Mingwei Li",
+       "Chao Yang",
+       "Da Shu",
+       "Jiao Zhang",
+       "Zheng Liu",
+       "Chaopeng Fu"
+      ],
+      "abstract": "Sodium-ion batteries are widely regarded as one of the most promising next-generation energy-storage technologies, yet overcoming the long-standing trade-off between capacity and cycling stability remains a central challenge in multicomponent cathode design. Trial-and-error discovery is slow in this high-dimensional space, while composition-only screening and predictions based on static DFT-relaxed structures overlook the effects of synthesis conditions and cycling protocols. A lifecycle-aware active-learning framework encodes composition, processing, and cycling protocol (CPP) descriptors to predict capacity and retention. The CPP-based model improves predictive accuracy and generalizes to unseen samples. Each closed-loop round screens ~250,000 candidates from a 20-trillion space. A phenomenological, structure-motivated atomic-structure propensity index (Ψ) narrows the high-performance set to ~400 candidates, from which four are synthesized for model updating. Across three rounds, 10 of 12 AI-selected P2 cathodes surpass the Pareto front constructed from the collected literature data. The best cathode delivers 203 mAh g-1 at 0.1 C, 98.9% retention after 100 cycles at 1 C, and 0.009% average capacity decay per cycle over 4000 cycles at 20 C. Atomic-resolution STEM reveals Cu-rich coherent atomic layers whose localized strain fields are consistent with pinning TMO2 slabs and suppressing irreversible phase transitions, providing a structural basis for long-life Na+ storage.",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.12839",
+      "pdf_url": "https://arxiv.org/pdf/2612.12839v1",
+      "categories": [
+       "cond-mat.mtrl-sci",
+       "cs.AI"
+      ],
       "title_ko": "",
       "summary": "",
       "points": [],
