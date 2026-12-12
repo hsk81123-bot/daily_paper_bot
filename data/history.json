@@ -440,6 +440,10 @@
    "date": "2026-11-26",
    "topic": "modeling"
   },
+  "doi:10.1149/1945-7111/aec8b3": {
+   "date": "2026-12-12",
+   "topic": "modeling"
+  },
   "doi:10.13140/rg.2.2.13155.41763": {
    "date": "2026-11-23",
    "topic": "modeling"
@@ -447,6 +451,10 @@
   "doi:10.18618/rep.e202646": {
    "date": "2026-12-04",
    "topic": "modeling"
+  },
+  "doi:10.21203/rs.3.rs-11728990/v1": {
+   "date": "2026-12-12",
+   "topic": "general"
   },
   "doi:10.32628/ijsrst13132642": {
    "date": "2026-11-22",
@@ -882,6 +890,14 @@
   },
   "t:piecewisearrheniuslongshorttermmemoryresidualcorrectionmodelingforwholelifestateofhealthestimationandremainingusefullife": {
    "date": "2026-10-15",
+   "topic": "modeling"
+  },
+  "t:polypropylenederivedcarboncappingenablesclosedporeengineeringinbiomassderivedhardcarbonforhighperformancesodiumionbatter": {
+   "date": "2026-12-12",
+   "topic": "general"
+  },
+  "t:predictionoflithiumionbatterystateofhealthbasedonfusedfeaturesandcnnbigruattention": {
+   "date": "2026-12-12",
    "topic": "modeling"
   },
   "t:probingthedualeffectofpolyfluoroalkanesinfluorinatedpolymerbasedquasisolidstateelectrolytesforhighvoltagelithiumbatterie": {
@@ -4700,6 +4716,62 @@
        "cond-mat.mtrl-sci",
        "cs.AI"
       ],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   }
+  },
+  "2026-12-12": {
+   "modeling": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Prediction of Lithium-Ion Battery State of Health Based on Fused Features and CNN-BiGRU-Attention",
+      "url": "https://doi.org/10.1149/1945-7111/aec8b3",
+      "published": "2026-12-10T00:00:00+00:00",
+      "source": "OpenAlex",
+      "authors": [
+       "Peng XU",
+       "赵心睿 心睿 赵",
+       "Wenzhengxing Zhengxing Wen",
+       "Haonan Ma",
+       "传涛 何"
+      ],
+      "abstract": "Lithium-ion batteries are widely used in electric vehicles and energy-storage systems, where accurate State of Health (SOH) estimation is essential for safe Battery Management System (BMS) operation. Addressing the shortcomings of existing SOH prediction methods—such as limited feature representation, insufficient modeling of time-series degradation, and poor generalization—this paper proposed an SOH prediction framework based on the fusion of Incremental Capacity (IC) and Differential Thermal Voltage (DTV) features, combined with a hybrid Convolutional Neural Network (CNN)-Bidirectional Gated Recurrent Unit (BiGRU)-Attention neural network. First, Gaussian filtering removed noise from raw IC and DTV curves to extract aging-related health features. After Pearson correlation analysis, features with correlation coefficients above 0.9 were selected as model inputs. Then, a CNN was employed to identify local variation patterns within the fused features, while a BiGRU was used to model long-term degradation dependencies. An attention mechanism was introduced to enhance the model’s ability to focus on key features, thereby enabling the prediction of the battery’s SOH. Experimental results showed that the model’s Mean Absolute Error (MAE) and Root Mean- Square Error (RMSE) values were both below 1%, while the coefficient of determination (R 2) was consistently above 0.95, achieving high‐accuracy SOH estimation.",
+      "venue": "Journal of The Electrochemical Society",
+      "doi": "10.1149/1945-7111/aec8b3",
+      "arxiv_id": "",
+      "pdf_url": "https://iopscience.iop.org/article/10.1149/1945-7111/aec8b3/pdf",
+      "categories": [],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   },
+   "general": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Polypropylene-Derived Carbon Capping Enables Closed-Pore Engineering in Biomass-Derived Hard Carbon for High-Performance Sodium-Ion Battery Anodes",
+      "url": "https://doi.org/10.21203/rs.3.rs-11728990/v1",
+      "published": "2026-12-11T00:00:00+00:00",
+      "source": "OpenAlex",
+      "authors": [
+       "Houxing Zhang",
+       "Yanshuang Meng",
+       "Fuliang Zhu"
+      ],
+      "abstract": "Biomass-derived hard carbon anodes suffer from low initial Coulombic efficiency (ICE) and sluggish kinetics due to their high specific surface area arising from open-pore structures. Herein, waste polypropylene (PP) is employed to engineer closed-pore structures in biomass-derived hard carbon (HC) through an in situ deposition strategy. During pyrolysis, PP-derived aromatic species preferentially deposit at pore openings and carbonize into a dense carbon layer, thereby effectively sealing the open pores. This strategy dramatically reduces the specific surface area from 897.94 to 15.54 m 2 g − 1 and contracts the interlayer spacing from 0.401 to 0.385 nm, confirming the successful construction of closed pores and enhanced carbon ordering. The sealed nanopores serve as specific storage sites for sodium metal clusters, boosting the low-voltage plateau capacity to 277.9 mAh g − 1, accounting for 52% of the total capacity. Consequently, the optimized anode delivers a reversible capacity of 388.3 mAh g − 1 and a high ICE of 77.8%, along with excellent rate performance, retaining a capacity of 225.7 mAh g − 1 after 500 cycles at 2 A g − 1. Moreover, the HC@PP//NVP full cell delivers a reversible capacity of 110.6 mAh g − 1 at 50 mA g − 1. In situ EIS-DRT analysis reveals that the closed-pore structure simultaneously reduces the solid electrolyte interphase (SEI) formation impedance, charge-transfer impedance, and solid-state diffusion barrier. This work provides a sustainable strategy for pore structure engineering of carbon anode materials.",
+      "venue": "Research Square",
+      "doi": "10.21203/rs.3.rs-11728990/v1",
+      "arxiv_id": "",
+      "pdf_url": "https://www.researchsquare.com/article/rs-11728990/v1.pdf?c=1796988001000",
+      "categories": [],
       "title_ko": "",
       "summary": "",
       "points": [],
