@@ -16,6 +16,10 @@
    "date": "2026-12-07",
    "topic": "general"
   },
+  "arxiv:2609.07302": {
+   "date": "2026-12-13",
+   "topic": "modeling"
+  },
   "arxiv:2609.40092": {
    "date": "2026-10-14",
    "topic": "modeling"
@@ -226,6 +230,10 @@
   },
   "arxiv:2612.12839": {
    "date": "2026-12-11",
+   "topic": "general"
+  },
+  "arxiv:2612.14613": {
+   "date": "2026-12-13",
    "topic": "general"
   },
   "arxiv:2612.17076": {
@@ -784,6 +792,10 @@
    "date": "2026-11-09",
    "topic": "modeling"
   },
+  "t:kerrenhancedspinmagnoncouplingforprotectednvcenterquantumbatteries": {
+   "date": "2026-12-13",
+   "topic": "general"
+  },
   "t:kineticelectrochemicalreactivetransportmodelingofcalciumleachingandporosityevolutioninmultiphaseconcrete": {
    "date": "2026-11-04",
    "topic": "modeling"
@@ -998,6 +1010,10 @@
   },
   "t:systemidentificationfornonlinearstochasticstatespacemodelsusingensemblekalmaninversionwithapplicationtolithiumionbatteri": {
    "date": "2026-10-22",
+   "topic": "modeling"
+  },
+  "t:timescaleawaresurrogateassistedmultiobjectiveoptimizationofbatterycelldesignforenergydensityfastcharginganddegradation": {
+   "date": "2026-12-13",
    "topic": "modeling"
   },
   "t:tokenizingbatterydegradationaphysicsinformedanduncertaintyawareframeworkforstateofhealthestimation": {
@@ -4772,6 +4788,65 @@
       "arxiv_id": "",
       "pdf_url": "https://www.researchsquare.com/article/rs-11728990/v1.pdf?c=1796988001000",
       "categories": [],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   }
+  },
+  "2026-12-13": {
+   "modeling": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Timescale-aware surrogate-assisted multi-objective optimization of battery cell design for energy density, fast charging, and degradation",
+      "url": "https://arxiv.org/abs/2609.07302",
+      "published": "2026-12-10T00:00:00+00:00",
+      "source": "OpenAlex",
+      "authors": [
+       "Qingbo Zhu",
+       "Changfu Zou",
+       "Yicun Huang",
+       "Chunqiu Xia",
+       "Torsten Wik"
+      ],
+      "abstract": "Battery cell design must balance energy density, fast-charging capability, and degradation, yet these metrics evolve over different timescales and are costly to optimize jointly. This work develops a timescale-aware surrogate-assisted framework that evaluates energy density and charging time in the fast timescale and battery degradation in the slow timescale. Physics-based simulations of 1501 cell designs generate 1442 quality-controlled samples across 12 manufacturing-relevant parameters. Objective-specific surrogates support total-order Sobol analysis, which reveals distinct parameter rankings across the three metrics. A cross-objective rank-union strategy then retains variables influential to at least one objective before evolutionary Pareto optimization. Re-evaluation of the optimized candidates using the original physics-based models confirms designs that outperform the reference cell in all three metrics. Attained by different designs, the objective-wise best solutions can reduce battery capacity loss by 40%, increase volumetric energy density by 19%, and shorten charging time by 30%. The framework makes Pareto exploration across disparate electrochemical timescales computationally tractable, enabling systematic multi-objective optimization of battery cell design.",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2609.07302",
+      "pdf_url": "https://arxiv.org/pdf/2609.07302",
+      "categories": [],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   },
+   "general": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Kerr-enhanced spin-magnon coupling for protected NV-center quantum batteries",
+      "url": "https://arxiv.org/abs/2612.14613",
+      "published": "2026-12-09T09:09:50+00:00",
+      "source": "arXiv",
+      "authors": [
+       "Cheng-Tai Wu",
+       "Tao-Feng Gan",
+       "Qing-Yun Qian",
+       "Xiang Hao"
+      ],
+      "abstract": "Coupling a quantum battery to an auxiliary bosonic mode is a common route to slowing its discharge, and stronger coupling is often pursued as stronger protection. Here we protect a nitrogen-vacancy (NV) center quantum battery from environmental decoherence with driven, Kerr-nonlinear magnons in a yttrium-iron-garnet (YIG) sphere, and benchmark it against a linear magnon and a bare NV with the same intrinsic relaxation rate $γ_{\\mathrm{NV}}$. We find that the coupling strength sets when the stored energy can be retrieved, not how fast it decays. The decay is set by dissipation alone: the energy revivals follow a closed-form envelope whose ratio to the bare battery grows exponentially whenever $κ< 2γ_{\\mathrm{NV}}$, and below a universal Lambert-W threshold even the first revival beats the bare battery for any underdamped coupling. Kerr squeezing, tuned via two experimentally accessible control parameters (the pump amplitude and the magnon detuning), enhances the coupling but leaves this envelope unchanged. Instead, it shortens the revival period nearly fourfold, giving ten rather than two work-extractable revivals for our parameters, shorter on-demand waits, and a growing tolerance to readout-timing errors. Intriguingly, between revivals the energy is held in a Wigner-negative magnon state, yet it returns to an almost uncorrelated NV and remains locally extractable. These results demonstrate a robust design rule for solid-state quantum batteries: low-loss magnons protect the stored energy, while Kerr pumping provides fast access to it.",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.14613",
+      "pdf_url": "https://arxiv.org/pdf/2612.14613v1",
+      "categories": [
+       "quant-ph"
+      ],
       "title_ko": "",
       "summary": "",
       "points": [],
