@@ -316,6 +316,10 @@
    "date": "2026-11-14",
    "topic": "modeling"
   },
+  "doi:10.1016/j.jpowsour.2026.242073": {
+   "date": "2026-12-14",
+   "topic": "modeling"
+  },
   "doi:10.1016/j.microrel.2026.116346": {
    "date": "2026-11-16",
    "topic": "modeling"
@@ -367,6 +371,10 @@
   "doi:10.1038/s41598-026-80575-1": {
    "date": "2026-11-30",
    "topic": "modeling"
+  },
+  "doi:10.1038/s41598-026-81147-z": {
+   "date": "2026-12-14",
+   "topic": "general"
   },
   "doi:10.1103/1l87-5hzr": {
    "date": "2026-11-05",
@@ -712,6 +720,10 @@
    "date": "2026-11-23",
    "topic": "modeling"
   },
+  "t:impactofmodelsimplificationsonsecondaryparticlelevelchemomechanicalsimulationsofnmccathodes": {
+   "date": "2026-12-14",
+   "topic": "modeling"
+  },
   "t:impactofrenewableenergypenetrationondatacenterreliabilityacoupledelectricalandthermalsimulationframework": {
    "date": "2026-12-09",
    "topic": "modeling"
@@ -886,6 +898,10 @@
   },
   "t:sodiumionbatteriesascomplementaryalternativestolithiumionbatteriesmaterialsperformanceandchallenges": {
    "date": "2026-12-08",
+   "topic": "general"
+  },
+  "t:solidphaselithiumconcentrationdistributionandaveragelithiationstateevolutioninblendedcathodesoflithiumionbatteriesundera": {
+   "date": "2026-12-14",
    "topic": "general"
   },
   "t:spectralengineeringofchargelocalizationandworkreliabilityincollectivequantumbatteries": {
@@ -4469,6 +4485,62 @@
       "categories": [
        "quant-ph"
       ],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   }
+  },
+  "2026-12-14": {
+   "modeling": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Impact of model simplifications on secondary particle-level chemo–mechanical simulations of NMC cathodes",
+      "url": "https://doi.org/10.1016/j.jpowsour.2026.242073",
+      "published": "2026-12-11T00:00:00+00:00",
+      "source": "OpenAlex",
+      "authors": [
+       "Szymon Buchaniec",
+       "Masashi Kishimoto",
+       "Hiroshi Iwai"
+      ],
+      "abstract": "Accurate modeling of lithium-ion battery cathodes at the particle scale is essential for understanding performance and degradation. Researchers often rely on simplifications, the impact of which remains poorly quantified. Here, we investigate the effect of common model simplifications on the chemo-mechanical behavior of polycrystalline NMC811 secondary particles during discharge. We develop a fully coupled three-dimensional model that accounts for anisotropic, concentration-dependent diffusion and elasticity within a finite-deformation framework and compare it against simplified formulations. Simulations reveal that common simplifying assumptions can significantly alter model predictions. In particular, the assumption of a constant diffusion coefficient leads to substantial deviations in the predicted state of charge, reaching 5.37 %, while constant elastic and swelling properties primarily affect stress distributions, with discrepancies reaching 111 % in the 95th percentile of the principal stress. These results highlight and quantify how common simplifications can affect model predictions of concentration and stress fields and underscore the importance of carefully selecting model assumptions in particle-scale battery simulations.",
+      "venue": "Journal of Power Sources",
+      "doi": "10.1016/j.jpowsour.2026.242073",
+      "arxiv_id": "",
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0378775326028235/pdf",
+      "categories": [],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   },
+   "general": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Solid-phase lithium concentration distribution and average lithiation-state evolution in blended cathodes of lithium-ion batteries under a one-dimensional isothermal model",
+      "url": "https://doi.org/10.1038/s41598-026-81147-z",
+      "published": "2026-12-13T00:00:00+00:00",
+      "source": "OpenAlex",
+      "authors": [
+       "Yue Zhang",
+       "张增龙",
+       "Qi Zhang",
+       "Zihao Wang",
+       "Duqiang Xin"
+      ],
+      "abstract": "Blended cathode systems provide a route for combining active materials with different electrochemical characteristics within a common porous electrode. In this study, a one-dimensional isothermal lithium-ion battery model was implemented in COMSOL Multiphysics using the “additional porous electrode” approach to represent LCO and NMC811 as independent active phases within the same positive-electrode domain. The two materials share the local electrolyte and electrode-scale potential environment while retaining their respective equilibrium-potential relations, interfacial kinetic parameters, solid-state diffusion properties, and lithium-concentration fields. The numerical implementation was additionally checked against published graphite/LMO experimental voltage–capacity data at 0.1C, 0.5C, and 1C after chemistry-specific re-parameterization, yielding voltage RMSE values of 0.1030–0.1385 V. This comparison is used as an implementation-level benchmark of the standard porous-electrode equations and numerical solution strategy, rather than as direct validation of the LCO/NMC811 blended-cathode predictions. Using the revised phase-specific parameterization, the calculated solid-phase lithium-concentration nonuniformity varies gradually with cathode composition rather than exhibiting a pronounced maximum at the intermediate NMC811 fractions. At the middle and late stages of discharge, the concentration difference along the positive-electrode thickness increases modestly as the NMC811 volume fraction increases from 20% to 80%. The theoretical positive-electrode areal capacity simultaneously decreases from 7.253 to 6.811 mAh cm \\({^{-2}}\\) under the adopted material parameters and usable lithiation ranges. These quantities are used as composition-dependent comparative indicators rather than as direct measures of practical cell energy density or long-term stability. A representative local sensitivity analysis of the solid-state diffusion coefficient further shows that the selected comparative lithiation indicator is only weakly affected by a prescribed \\(\\pm 20\\%\\) variation in \\(D_s\\) , with a maximum absolute difference of 0.00028 among the investigated cases. Overall, the model provides a phase-resolved numerical framework for comparing solid-phase concentration evolution and electrochemical responses of multi-active-material porous electrodes under controlled operating conditions.",
+      "venue": "Scientific Reports",
+      "doi": "10.1038/s41598-026-81147-z",
+      "arxiv_id": "",
+      "pdf_url": "https://www.nature.com/articles/s41598-026-81147-z_reference.pdf",
+      "categories": [],
       "title_ko": "",
       "summary": "",
       "points": [],
