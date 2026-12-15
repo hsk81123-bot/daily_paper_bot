@@ -232,6 +232,14 @@
    "date": "2026-12-11",
    "topic": "modeling"
   },
+  "arxiv:2612.19501": {
+   "date": "2026-12-15",
+   "topic": "general"
+  },
+  "arxiv:2612.20575": {
+   "date": "2026-12-15",
+   "topic": "modeling"
+  },
   "doi:10.1002/aenm.71710": {
    "date": "2026-10-23",
    "topic": "general"
@@ -620,6 +628,10 @@
    "date": "2026-11-29",
    "topic": "general"
   },
+  "t:distillingelectrochemicalbatteryagingintointerpretablesohequationfordegradationawareenergymanagement": {
+   "date": "2026-12-15",
+   "topic": "modeling"
+  },
   "t:dualactionofelectrolyteadditivesinhighvoltageliioncells": {
    "date": "2026-11-21",
    "topic": "general"
@@ -895,6 +907,10 @@
   "t:speedtopowerdominatesenergycostsforaidatacenterstechnoeconomicanalysisofpoweringaiinthecontinentalunitedstates": {
    "date": "2026-11-15",
    "topic": "modeling"
+  },
+  "t:stabilityandselectiveiontransportinamorphouscathodecoatingsfornaionbatteries": {
+   "date": "2026-12-15",
+   "topic": "general"
   },
   "t:stablechargedenergyandphasetransitionsinananisotropicdickequantumbatterywithkerrnonlinearity": {
    "date": "2026-10-22",
@@ -4463,6 +4479,65 @@
       "arxiv_id": "",
       "pdf_url": "https://www.nature.com/articles/s41598-026-81147-z_reference.pdf",
       "categories": [],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   }
+  },
+  "2026-12-15": {
+   "modeling": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Distilling Electrochemical Battery Aging into Interpretable SOH Equation for Degradation-Aware Energy Management",
+      "url": "https://arxiv.org/abs/2612.20575",
+      "published": "2026-12-13T09:23:08+00:00",
+      "source": "arXiv",
+      "authors": [
+       "Dafang Zhao",
+       "Yang Deng",
+       "Ittetsu Taniguchi"
+      ],
+      "abstract": "Degradation-aware scheduling of building batteries needs an aging model that remains accurate for long-term operation, is physically admissible, and is cheap enough to sit inside second-resolution nonlinear optimization. Electrochemical models meet the first two requirements but not the third, whereas throughput, rainflow and neural surrogates trade physical structure for tractability. We calibrate a single-particle model with electrolyte (SPMe) on yearly battery aging dataset, selecting ethylene-carbonate (EC) reaction-limited solid-electrolyte-interphase growth and stress-driven active-material loss, and distil it by physics-informed symbolic regression (PIML-SR) into a four-parameter SOH equation driven by elapsed time, cumulative SOC$^2$ and cumulative C-rate$^2$. The frozen equation passes four physics gates and, run fully open loop over the 47,908-point real battery aging trajectory, reaches an SOH RMSE of 1.30\\%, against 9.15 and 5.55\\% for LSTM and Transformer surrogates. Embedded in a two-layer (24~h/15~min and 15~min/1~s) building energy management system with weekly battery-management feedback, it lowers physical SOH loss by 0.71 percentage points (21.0\\% relative) against a throughput-penalty controller at a matched 30-day bill. Over a 365-day simulation under a dynamic tariff indexed to 30-min wholesale spot prices, the Lifetime-Opt strategy reduces SOH loss from 15.28 to 12.26\\% for a 9.97\\% higher bill.",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.20575",
+      "pdf_url": "https://arxiv.org/pdf/2612.20575v1",
+      "categories": [
+       "eess.SY"
+      ],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   },
+   "general": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Stability and selective ion transport in amorphous cathode coatings for Na-ion batteries",
+      "url": "https://arxiv.org/abs/2612.19501",
+      "published": "2026-12-11T23:54:58+00:00",
+      "source": "arXiv",
+      "authors": [
+       "Roberta Pascazio",
+       "Vir Karan",
+       "Bryant Li",
+       "Kristin A. Persson"
+      ],
+      "abstract": "Cathode degradation is known to limit cycle life in sodium-ion batteries (NIBs). At high operating voltages and elevated temperatures, oxygen loss contributes to this degradation by driving surface reconstruction, for example, from a layered cathode structure to resistive rock-salt or spinel phases. Protective coatings provide a strategy to mitigate this issue. Ideally, a coating should be simultaneously electrochemically and chemically stable, block O2- loss, and exhibit fast Na+ transport. To this end, we perform a high-throughput computational screening of over 200,000 candidate compounds from the Materials Project, applying sequential electrochemical stability and thermodynamic compatibility filters against representative NIB cathode and electrolyte compositions to identify promising coating chemistries. We use machine learning molecular dynamics (ML-MD) to evaluate Na+ and O2- diffusivity in promising materials and compare their performance to target diffusivity thresholds derived at practical coating thicknesses (1-10 nm) and oxygen-reservoir conditions. We find that polyanionic oxides bind O2- while leaving Na+ largely free to move. Among the materials investigated, those with the most favorable transport properties fall short of the oxidation stability threshold, revealing a trade-off between electrochemical stability and oxygen blocking.",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.19501",
+      "pdf_url": "https://arxiv.org/pdf/2612.19501v1",
+      "categories": [
+       "cond-mat.mtrl-sci"
+      ],
       "title_ko": "",
       "summary": "",
       "points": [],
