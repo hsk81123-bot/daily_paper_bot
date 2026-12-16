@@ -328,6 +328,10 @@
    "date": "2026-11-06",
    "topic": "general"
   },
+  "doi:10.1021/acsenergylett.6c02501": {
+   "date": "2026-12-16",
+   "topic": "general"
+  },
   "doi:10.1021/acsenergylett.6c02511": {
    "date": "2026-11-14",
    "topic": "general"
@@ -472,6 +476,10 @@
    "date": "2026-11-12",
    "topic": "general"
   },
+  "doi:10.61424/rjcime.v3i2.1185": {
+   "date": "2026-12-16",
+   "topic": "modeling"
+  },
   "doi:10.65148/ecn/2026023": {
    "date": "2026-12-08",
    "topic": "modeling"
@@ -523,6 +531,14 @@
   "t:anadaptivephysicsguidedframeworkforlithiumionbatterytemperatureforecasting": {
    "date": "2026-12-01",
    "topic": "modeling"
+  },
+  "t:anaidrivendigitaltwinframeworkintegratingmultidomainmanufacturingoperationalandenvironmentaldatathroughphysicsinformedma": {
+   "date": "2026-12-16",
+   "topic": "modeling"
+  },
+  "t:anionimmobilizedfunctionaldielectricframeworkasalicoordinationstructureconverterforstablesolidstatelithiummetalbatteries": {
+   "date": "2026-12-16",
+   "topic": "general"
   },
   "t:anovelmethodformechanicalbatteryabusetestingplanetarymillcalorimetricevaluationofallsolidstatebatterymaterialsandtheirsa": {
    "date": "2026-11-04",
@@ -4464,6 +4480,65 @@
       "categories": [
        "cond-mat.mtrl-sci"
       ],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   }
+  },
+  "2026-12-16": {
+   "modeling": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "An AI-Driven Digital Twin Framework Integrating Multi-Domain Manufacturing, Operational, and Environmental Data through Physics-Informed Machine Learning (PIML) for Corrosion Prognostics and Remaining Useful Life (RUL) Estimation of Solar Photovoltaic Mou",
+      "url": "https://doi.org/10.61424/rjcime.v3i2.1185",
+      "published": "2026-12-15T00:00:00+00:00",
+      "source": "OpenAlex",
+      "authors": [
+       "Ashique Zaman",
+       "Shipon Chandra Barman",
+       "Anwar Hakim Tamim"
+      ],
+      "abstract": "The increasing deployment of solar photovoltaic (PV) systems has created a growing need for reliable structural health management and long-term durability assessment of mounting and tracking structures. These metallic components are continuously exposed to environmental and operational conditions that may accelerate corrosion, material deterioration, and structural degradation. Conventional inspection and corrosion assessment approaches often face limitations in continuous monitoring, degradation forecasting, and Remaining Useful Life (RUL) estimation. This systematic review investigates the potential integration of artificial intelligence (AI), machine learning (ML), Physics-Informed Machine Learning (PIML), and Digital Twin (DT) technologies for corrosion prognostics in solar PV structural components. The review examines major corrosion mechanisms, including atmospheric, galvanic, pitting, and crevice corrosion, alongside manufacturing, material, operational, and environmental data requirements. Conventional ML and deep learning approaches are evaluated in relation to corrosion prediction, while physics-informed models are explored for incorporating electrochemical principles, corrosion kinetics, and material degradation mechanisms. Furthermore, digital twin architectures are investigated for integrating physical PV structures with virtual representations and intelligent prognostic models. Based on the synthesized literature, an integrated AI-driven digital twin framework is proposed to connect multi-domain data, data-driven prediction, physical degradation modelling, corrosion assessment, and RUL estimation. The review also identifies important research challenges, including limited component-specific datasets, model uncertainty, real-time data synchronization, and insufficient experimental validation. The proposed framework provides a conceptual foundation for advancing intelligent corrosion monitoring, structural health assessment, and predictive maintenance of solar PV mounting and tracking systems.",
+      "venue": "Research Journal in Civil Industrial and Mechanical Engineering",
+      "doi": "10.61424/rjcime.v3i2.1185",
+      "arxiv_id": "",
+      "pdf_url": "https://bluemarkpublishers.com/index.php/RJIEE/article/download/1185/1005",
+      "categories": [],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   },
+   "general": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Anion-Immobilized Functional Dielectric Framework as a Li+ Coordination-Structure Converter for Stable Solid-State Lithium Metal Batteries",
+      "url": "https://doi.org/10.1021/acsenergylett.6c02501",
+      "published": "2026-12-15T00:00:00+00:00",
+      "source": "OpenAlex",
+      "authors": [
+       "Mowei Weng",
+       "Hanghua Wu",
+       "Jie Biao",
+       "Chen Liu",
+       "Hao Lin",
+       "Jinlong Yang",
+       "Baohui Ren",
+       "Yanfei Huang"
+      ],
+      "abstract": "Solid-state lithium metal batteries suffer from uncontrollable lithium dendrites driven by anion migration-induced space-charge layers and unstable solid electrolyte interphases (SEIs). Conventional anion immobilization strategies suppress dendrites but sacrifice ionic conductivity and hinder anion aggregate (AGG) formation crucial for SEI stability. Here, we construct a functional dielectric framework (FDF) by embedding amino-rich linear polyethyleneimine into a high-dielectric poly (vinylidene fluoride-co-trifluoroethylene) matrix via electrospinning. With rich −NH2 groups, the FDF locally anchors anions through electrostatic interactions, increasing the Li+ transference number to 0.53 while suppressing intense space-charge fields and dendritic nucleation. Also, FDF acts as a Li+-coordination structural converter, weakening Li+−dimethylformamide coordination and enriching surrounding anions to promote AGGs and stabilize the SEI. Consequently, the Li||Li cell achieves a lifespan exceeding 6900 h at 0.1 mA cm−2 and 25 °C. Li||LiNi0.8Co0.1Mn0.1O2 cell exhibits stable cycle performance at an areal loading of 5.69 mg cm−2, demonstrating the practical potential of this approach.",
+      "venue": "ACS Energy Letters",
+      "doi": "10.1021/acsenergylett.6c02501",
+      "arxiv_id": "",
+      "pdf_url": "",
+      "categories": [],
       "title_ko": "",
       "summary": "",
       "points": [],
