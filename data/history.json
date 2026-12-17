@@ -412,6 +412,10 @@
    "date": "2026-12-12",
    "topic": "modeling"
   },
+  "doi:10.1149/1945-7111/aecfb2": {
+   "date": "2026-12-18",
+   "topic": "modeling"
+  },
   "doi:10.13140/rg.2.2.13155.41763": {
    "date": "2026-11-23",
    "topic": "modeling"
@@ -422,6 +426,10 @@
   },
   "doi:10.21203/rs.3.rs-11728990/v1": {
    "date": "2026-12-12",
+   "topic": "general"
+  },
+  "doi:10.26434/chemrxiv.15014116/v1": {
+   "date": "2026-12-18",
    "topic": "general"
   },
   "doi:10.32628/ijsrst13132642": {
@@ -720,6 +728,10 @@
    "date": "2026-11-15",
    "topic": "general"
   },
+  "t:influenceofsurfaceoxidationontheelectrochemicalbehaviorofcommercialmicrometricsiliconanodesforlithiumionbatteries": {
+   "date": "2026-12-18",
+   "topic": "general"
+  },
   "t:jointelectricitypriceandloadforecastingfordatacenterbatterydispatchusingpolynomialdiffusionmodels": {
    "date": "2026-11-09",
    "topic": "modeling"
@@ -883,6 +895,10 @@
   "t:solidphaselithiumconcentrationdistributionandaveragelithiationstateevolutioninblendedcathodesoflithiumionbatteriesundera": {
    "date": "2026-12-14",
    "topic": "general"
+  },
+  "t:spatiallyresolvedp4dagingmodellinkinginterdependentdegradationmechanismstokneeandendoflifeprediction": {
+   "date": "2026-12-18",
+   "topic": "modeling"
   },
   "t:spectralengineeringofchargelocalizationandworkreliabilityincollectivequantumbatteries": {
    "date": "2026-11-23",
@@ -4468,6 +4484,64 @@
       "categories": [
        "quant-ph"
       ],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   }
+  },
+  "2026-12-18": {
+   "modeling": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Spatially Resolved p4D Aging Model Linking Interdependent Degradation Mechanisms to Knee and End-of-Life Prediction",
+      "url": "https://doi.org/10.1149/1945-7111/aecfb2",
+      "published": "2026-12-16T00:00:00+00:00",
+      "source": "OpenAlex",
+      "authors": [
+       "Emmanuel Yerumoh",
+       "Francisco Fernandez",
+       "Lalan-Kumar Singh",
+       "Mohamed Ati",
+       "Alejandro A. Franco"
+      ],
+      "abstract": "Forecasting lithium-ion battery lifetime is challenging because aging proceeds through coupled, nonlinear processes, which physics-based models can resolve mechanistically. We present a pseudo-4D (3D+1D) electrochemical–thermal–aging model coupling DFN electrochemistry and heat transfer with SEI growth, lithium plating, and transition-metal dissolution, migration, and deposition, capturing loss of lithium inventory, loss of active material, and impedance rise. The model was parameterized for an industrial LFP/graphite blade cell using capacity-fade data at 1C and 25 °C, supplemented by literature values, and used to simulate CCCV protocols from −10 °C to 60 °C and 1C to 6C. At 6 C and 60 °C it predicts a capacity knee at cycle 316 and 17.6% capacity loss after 539 cycles, attributed to lithium plating (12.9%), SEI growth (2.3%), Fe-induced SEI growth (0.5%) and impedance rise (1.5%). The knee follows a transition in plated lithium inventory at about cycle 200, driven by local transport limitations at the anode/separator interface. A p2D version of the model agrees with the 3D model until plating begins, showing that plating-driven fade depends strongly on model dimensionality. These results clarify how aging mechanisms shape the knee, informing lifetime forecasting and extension.",
+      "venue": "Journal of The Electrochemical Society",
+      "doi": "10.1149/1945-7111/aecfb2",
+      "arxiv_id": "",
+      "pdf_url": "",
+      "categories": [],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   },
+   "general": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Influence of Surface Oxidation on the Electrochemical Behavior of Commercial Micrometric Silicon Anodes for Lithium-Ion Batteries",
+      "url": "https://doi.org/10.26434/chemrxiv.15014116/v1",
+      "published": "2026-12-16T00:00:00+00:00",
+      "source": "OpenAlex",
+      "authors": [
+       "J.P. Bonnet",
+       "Mohamed Elmouhinni",
+       "Loubna Bazzi",
+       "Hélène Tonnoir",
+       "Véronique Bonnet"
+      ],
+      "abstract": "Silicon (Si) is a promising anode material for lithium-ion batteries (LIBs) because of its high theoretical capacity. However, the large volume changes during cycling cause particle pulverization, electrode delamination, and continuous growth of the solid electrolyte interphase (SEI), particularly in micro-sized silicon (µ-Si). This study compares three commercial µ-Si powders from a single manufacturer (Nov-Spheric, Nov-3N, and Nov-4N) with different surface oxidation levels, using a sodium carboxymethyl cellulose (Na-CMC, 90 kg mol-1) binder. LECO combustion analysis, thermogravimetric analysis (TGA), and X-ray photoelectron spectroscopy (XPS) show that the powders have different oxygen contents and that ball milling increases their oxidation, most strongly for Nov-3N. In LP30 electrolyte without additives, the least oxidized powder after milling, Nov-Spheric, delivers the highest initial capacity and the lowest interfacial resistance. With 10 wt% fluoroethylene carbonate (FEC), the most oxidized powder, Nov-3N, shows the best stability and delivers 2012 mAh g-1 after 100 cycles. We propose that, in the presence of FEC, the lithiation of the surface oxide into lithium silicates contributes to a more stable interphase. Because the powders also differ in particle size and morphology, surface oxidation is discussed as one of several interacting parameters.",
+      "venue": "ChemRxiv",
+      "doi": "10.26434/chemrxiv.15014116/v1",
+      "arxiv_id": "",
+      "pdf_url": "",
+      "categories": [],
       "title_ko": "",
       "summary": "",
       "points": [],
