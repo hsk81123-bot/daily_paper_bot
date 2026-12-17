@@ -232,6 +232,14 @@
    "date": "2026-12-15",
    "topic": "modeling"
   },
+  "arxiv:2612.23565": {
+   "date": "2026-12-17",
+   "topic": "modeling"
+  },
+  "arxiv:2612.24111": {
+   "date": "2026-12-17",
+   "topic": "general"
+  },
   "doi:10.1002/aenm.71710": {
    "date": "2026-10-23",
    "topic": "general"
@@ -580,6 +588,10 @@
    "date": "2026-10-24",
    "topic": "modeling"
   },
+  "t:contextawarebatterylifetimepredictionacrossheterogeneousagingscenarios": {
+   "date": "2026-12-17",
+   "topic": "modeling"
+  },
   "t:coupleddesignofsiliconanodesandsolidstateelectrolytesforhighperformanceallsolidstatebatteries": {
    "date": "2026-10-25",
    "topic": "general"
@@ -862,6 +874,10 @@
   },
   "t:seievolutiononsiloxeneanodesinsolidandliquidelectrolytesviaanionsievingelectronconductinginterfaciallayer": {
    "date": "2026-11-28",
+   "topic": "general"
+  },
+  "t:selftrappingandguaranteedchargeofaoneaxistwistingquantumbatteryunderanuncertaindrive": {
+   "date": "2026-12-17",
    "topic": "general"
   },
   "t:siliconbasedanodesforlithiumandsodiumionbatteriesnanoparticledesigncompositeengineeringfailuremechanismsandpracticalchal": {
@@ -4462,6 +4478,74 @@
       "arxiv_id": "",
       "pdf_url": "",
       "categories": [],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   }
+  },
+  "2026-12-17": {
+   "modeling": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Context-aware battery lifetime prediction across heterogeneous aging scenarios",
+      "url": "https://arxiv.org/abs/2612.23565",
+      "published": "2026-12-15T00:00:00+00:00",
+      "source": "arXiv",
+      "authors": [
+       "Peiheng Lai",
+       "Chenhang Zheng",
+       "Hao Wu",
+       "Hao Cheng",
+       "Mingyu Luo",
+       "Ting Wang",
+       "Bing Li",
+       "Viktor Korzhikov-Vlakh",
+       "Xiaohe Song",
+       "Kay Chen Tan",
+       "Minggang Zeng",
+       "Ming Yang"
+      ],
+      "abstract": "Accurate early prediction of lithium-ion battery lifetime is essential for accelerating cell development yet remains challenging across heterogeneous aging conditions. Variations in battery chemistry, operating temperature, and voltage window affect how early electrochemical signals relate to cycle life, making it difficult for existing data-driven models to simultaneously achieve high accuracy, low-data stability and computational scalability. Here, we present MetaLife, a context-aware framework that encodes these physical and operational conditions as metadata, with explicit residual correction to a base estimator built from early degradation spectra and statistical priors. This framework enables a robust prediction across diverse battery conditions with improved accuracy and efficiency. Validated on 707 cells from eight public datasets across multiple prediction scenarios, MetaLife achieves an overall MAPE of 14.9%, outperforming the state-of-the-art model (16.1%) with stronger low-data stability. Furthermore, metadata encoding scales input features linearly with training cells rather than quadratically as in the existing models, cutting the training time from hours to a minute. This scalability makes pooled pretraining across hundreds of cells practical, effectively reducing prediction error when transferring to new battery systems with limited training data and cycles. Overall, MetaLife establishes an accurate, scalable foundation for early lifetime assessment, lowering experimental burdens across emerging battery technologies.",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.23565",
+      "pdf_url": "https://arxiv.org/pdf/2612.23565v1",
+      "categories": [
+       "physics.comp-ph",
+       "cond-mat.mtrl-sci"
+      ],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   },
+   "general": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Self-trapping and guaranteed charge of a one-axis-twisting quantum battery under an uncertain drive",
+      "url": "https://arxiv.org/abs/2612.24111",
+      "published": "2026-12-15T09:46:28+00:00",
+      "source": "arXiv",
+      "authors": [
+       "M. Y. Abd-Rabbou",
+       "A. -S. F. Obada",
+       "Cong-Feng Qiao"
+      ],
+      "abstract": "We study the charging of a quantum battery of many two-level systems with a one-axis-twisting interaction. A resonant drive charges the battery, and its amplitude can change in time within a known band. The interaction alone cannot change the number of excitations, and the collective spin has a bounded length. Together these give an upper limit on the charge for any number of two-level systems, also with collective decay. For a large battery the collective spin precesses about the drive and a self-field set by the charge. Below half charge the self-field turns the spin towards the drive axis, and a drive weaker than a threshold leaves the battery self-trapped. Bounding the angular speed of the spin from both sides, we obtain lower and upper limits on the charge as functions of time up to half charge, attained by the weakest and the strongest constant drives. Above half charge the self-field reverses. Away from the threshold a numerical optimisation over a range of bands shows that the constant drives remain the fastest and the slowest drives up to a guaranteed charge. Every drive in the band reaches or approaches this charge, and a drive that switches once reaches no more. We obtain the guaranteed charge in closed form. For narrow bands it jumps at the threshold, a consequence of the transition between Josephson and Rabi dynamics. Exact dynamics of finite batteries approaches the results for a large battery, and near the threshold it smooths the jump. Collective decay raises the self-trapping threshold, and above it the decaying constant drives remain the fastest and the slowest drives below half charge. With decay the state is mixed, and in finite batteries the largest ergotropy falls together with the largest charge.",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.24111",
+      "pdf_url": "https://arxiv.org/pdf/2612.24111v1",
+      "categories": [
+       "quant-ph"
+      ],
       "title_ko": "",
       "summary": "",
       "points": [],
