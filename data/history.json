@@ -16,6 +16,10 @@
    "date": "2026-12-07",
    "topic": "general"
   },
+  "arxiv:2608.04690": {
+   "date": "2026-12-19",
+   "topic": "general"
+  },
   "arxiv:2609.07302": {
    "date": "2026-12-13",
    "topic": "modeling"
@@ -231,6 +235,10 @@
   "arxiv:2612.24111": {
    "date": "2026-12-17",
    "topic": "general"
+  },
+  "arxiv:2612.28995": {
+   "date": "2026-12-19",
+   "topic": "modeling"
   },
   "doi:10.1002/aenm.71710": {
    "date": "2026-10-23",
@@ -788,6 +796,10 @@
    "date": "2026-11-28",
    "topic": "modeling"
   },
+  "t:multitimescalethermaldoylefullernewmanmodeloflifepo44680cellsfordynamicloadsfrommillisecondstohours": {
+   "date": "2026-12-19",
+   "topic": "modeling"
+  },
   "t:nanostructureengineeringofsiliconbasedanodesforhighenergylithiumionbatteriesstrategiesperformanceandpracticalchallenges": {
    "date": "2026-11-12",
    "topic": "general"
@@ -834,6 +846,10 @@
   },
   "t:quantifyingtheinplanepermeabilityofbatteryelectrodestodeepenthemechanisticunderstandingofelectrolytemotioninducedsaltinh": {
    "date": "2026-12-04",
+   "topic": "general"
+  },
+  "t:ramansignaturesoflithiumiondynamicsinllzogarnetelectrolytesatomisticinsightsfrommdramancalculations": {
+   "date": "2026-12-19",
    "topic": "general"
   },
   "t:rationalintegrationofmultipleadditivesforhightemperaturelithiumionbatteries": {
@@ -4465,6 +4481,70 @@
       "doi": "10.26434/chemrxiv.15014116/v1",
       "arxiv_id": "",
       "pdf_url": "",
+      "categories": [],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   }
+  },
+  "2026-12-19": {
+   "modeling": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Multi-Timescale Thermal Doyle-Fuller-Newman Model of LiFePO4 4680 Cells for Dynamic Loads from Milliseconds to Hours",
+      "url": "https://arxiv.org/abs/2612.28995",
+      "published": "2026-12-17T15:56:13+00:00",
+      "source": "arXiv",
+      "authors": [
+       "Remus Teodorescu",
+       "Nicolai A. Weinreich",
+       "Muhittin Berke Bilgin",
+       "Wenzel Prochazka",
+       "Franz Pichler"
+      ],
+      "abstract": "Battery-management models are increasingly derived from physics-based models that must hold over the time scales of a dynamic load. We present a multi-timescale thermal Doyle-Fuller-Newman model (MT-TDFN) of a 15 A h LiFePO4/graphite 4680 cell. Four elements, each the continuum form of a particle-scale process, are added to a thermal Doyle-Fuller-Newman model: double layers at both electrodes with a resistive cathode surface film; an exchange current set by the fixed compositions of the two coexisting phases; ten populations of cathode particles that switch between charge and discharge branches and relax over seconds to hours; and a resistive lithiated shell that grows toward the end of a discharge. Identified window by window on 54 h of pulse, rest and titration data, the model has RMS errors of at most 0.17 m$Ω$ over the first second after current steps, 0.42 m$Ω$ for the 10 s pulse resistance between 27 and 90 % state of charge and 4.4 mV for the rest voltage after titration; the delivered charge at 1C and 2C is within 0.5 %. On a dynamic profile not used for identification the voltage error is 13.4 mV RMS, against 19.1 mV without these elements, and the can-temperature error 0.45 K.",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.28995",
+      "pdf_url": "https://arxiv.org/pdf/2612.28995v1",
+      "categories": [
+       "physics.chem-ph",
+       "cond-mat.mtrl-sci",
+       "eess.SY"
+      ],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   },
+   "general": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Raman Signatures of Lithium Ion Dynamics in LLZO Garnet Electrolytes: Atomistic Insights from MD-Raman Calculations",
+      "url": "https://arxiv.org/abs/2608.04690",
+      "published": "2026-12-16T00:00:00+00:00",
+      "source": "OpenAlex",
+      "authors": [
+       "Takeru Miyagawa",
+       "W. H. O'Leary",
+       "Manuel Grumet",
+       "Hyunwon Chu",
+       "Jennifer L. M. Rupp",
+       "Waldemar Kaiser",
+       "David A. Egger"
+      ],
+      "abstract": "Lithium lanthanum zirconate (LLZO) garnets are among the most promising solid electrolytes for next-generation batteries owing to their high ionic conductivity, chemical stability, and compatibility with lithium metal. Raman spectroscopy is commonly employed to distinguish the highly conductive cubic phase from the poorly conductive tetragonal phase of LLZO, yet the atomistic origin of these spectral differences and their direct connection to Li-ion transport remain unresolved. Here, we close this gap by comparing computed and experimental Raman spectra for the tetragonal, cubic, and Ta-doped variants of LLZO, with the computed spectra obtained from the MD-Raman approach that combines machine-learning molecular dynamics with first-principles polarizability calculations. We show that the contrasting ionic transport behavior across these LLZO variants is encoded in the vibrational dynamics of the lithium sublattice and gives rise to distinct features in their Raman spectra. A symmetry-resolved analysis further reveals that experimentally observed Raman peaks do not correspond to individual normal modes but instead arise from overlapping contributions of multiple symmetry channels, challenging conventional peak-assignment approaches. By explicitly connecting experimentally accessible Raman signatures to the underlying atomic-scale dynamics, our results show how Raman spectroscopy can move beyond empirical phase identification toward a microscopic probe of Li-ion dynamics in lithium garnet electrolytes.",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2608.04690",
+      "pdf_url": "https://arxiv.org/pdf/2608.04690",
       "categories": [],
       "title_ko": "",
       "summary": "",
