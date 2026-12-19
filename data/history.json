@@ -300,6 +300,10 @@
    "date": "2026-11-24",
    "topic": "modeling"
   },
+  "doi:10.1016/j.est.2026.126121": {
+   "date": "2026-12-20",
+   "topic": "modeling"
+  },
   "doi:10.1016/j.jpowsour.2026.241725": {
    "date": "2026-10-25",
    "topic": "modeling"
@@ -346,6 +350,10 @@
   },
   "doi:10.1021/acsnano.6c13032": {
    "date": "2026-10-25",
+   "topic": "general"
+  },
+  "doi:10.1021/acsnano.6c17665": {
+   "date": "2026-12-20",
    "topic": "general"
   },
   "doi:10.1021/acssuschemeng.6c06630": {
@@ -511,6 +519,10 @@
   "t:adaptivereliabilityreservesforresidentialbatteryfleets": {
    "date": "2026-11-27",
    "topic": "general"
+  },
+  "t:adaptivestateofchargeestimationforlithiumionbatteriesusingoptimisedfilteringandmachinelearning": {
+   "date": "2026-12-20",
+   "topic": "modeling"
   },
   "t:adatadrivenoptimizationframeworkforstateofhealthestimationoflithiumionbatteriesusingfactoryprovidedindustrialagingdata": {
    "date": "2026-12-06",
@@ -874,6 +886,10 @@
   },
   "t:seievolutiononsiloxeneanodesinsolidandliquidelectrolytesviaanionsievingelectronconductinginterfaciallayer": {
    "date": "2026-11-28",
+   "topic": "general"
+  },
+  "t:selectivesolvationengineeringenablesstablelithiummetalbatteriesthroughmodulatedinterphaseevolution": {
+   "date": "2026-12-20",
    "topic": "general"
   },
   "t:selftrappingandguaranteedchargeofaoneaxistwistingquantumbatteryunderanuncertaindrive": {
@@ -4545,6 +4561,76 @@
       "doi": "",
       "arxiv_id": "2608.04690",
       "pdf_url": "https://arxiv.org/pdf/2608.04690",
+      "categories": [],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   }
+  },
+  "2026-12-20": {
+   "modeling": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Adaptive state-of-charge estimation for lithium-ion batteries using optimised filtering and machine learning",
+      "url": "https://doi.org/10.1016/j.est.2026.126121",
+      "published": "2026-12-16T00:00:00+00:00",
+      "source": "OpenAlex",
+      "authors": [
+       "Mohamed Ali Abdelgaliel Mohamed",
+       "Tung Fai Yu",
+       "Mo'ath El‐Dalahmeh",
+       "Truong Bui",
+       "Burak Celen",
+       "Mona Faraji Niri",
+       "Thomas R. B. Grandjean"
+      ],
+      "abstract": "Accurate parameter estimation for Lithium-ion Batteries (LIBs) is essential for efficient Battery Management Systems (BMS), particularly in Electric Vehicle (EV) applications. This paper presents a two-layer framework that optimises the parameters of Adaptive Forgetting Factor Recursive Least Squares (AFFRLS) and Unscented Kalman Filter (UKF) algorithms for real-time State of Charge (SoC) estimation under diverse operating conditions. In the offline layer, Particle Swarm Optimisation (PSO) is employed to determine optimal parameters across multiple drive cycles (DST, US06, FUDS, UDDS, BJDST), temperatures from −10 °C to 45 °C, and five initial SoC error levels (1%, 5%, 8%, 10%, 12%), resulting in 100 distinct operating scenarios. A compact set of five features (Mean, RMS, Kurtosis, Temperature, and Initial SoC Error) describing the expected operating condition is used to train an ensemble machine learning model, enabling lightweight prediction of the initial AFFRLS and UKF parameters from information available before operation, without retraining, while the estimator itself runs in real time. Hardware-in-the-Loop (HIL) validation demonstrates high accuracy and robustness, achieving sub-percent SoC estimation agreement with the MACCOR-recorded reference in post-convergence tracking and voltage prediction errors under 25 mV, with a total per-cycle execution time of approximately 3.5 ms, more than two orders of magnitude below the 1 s sampling period. The proposed approach provides a scalable and adaptive solution for dynamic EV battery management.",
+      "venue": "Journal of Energy Storage",
+      "doi": "10.1016/j.est.2026.126121",
+      "arxiv_id": "",
+      "pdf_url": "",
+      "categories": [],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   },
+   "general": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Selective Solvation Engineering Enables Stable Lithium Metal Batteries through Modulated Interphase Evolution",
+      "url": "https://doi.org/10.1021/acsnano.6c17665",
+      "published": "2026-12-18T00:00:00+00:00",
+      "source": "OpenAlex",
+      "authors": [
+       "Qingping Wu",
+       "Christian Leibing",
+       "Yuhan Mei",
+       "Adrian Jonas",
+       "Burkhard Beckhoff",
+       "Dongjiu Xie",
+       "Sijia Cao",
+       "Zdravko Kochovski",
+       "Johannes Schmidt",
+       "Liqiang Lu",
+       "Yan Qing Guo",
+       "Jin Yang",
+       "Shengxuan Lin",
+       "Andrea Balducci",
+       "Yan Qing Lu"
+      ],
+      "abstract": "Lithium–metal batteries (LMBs) are limited by unfavorable Li+ solvation that governs interphase chemistry and lithium deposition. Here, a hybrid electrolyte enables selective cosolvation to regulate Li+ coordination and solid-electrolyte interphase (SEI) formation. This electrolyte, composed of tetraethoxyglyoxal (TEG) and propylene carbonate (PC), and denoted as TPE, enables a selective cosolvation mechanism in which multidentate ether coordination and polar carbonate solvation cooperatively reorganize the Li+ coordination environment. The resulting solvation structure converts that association into an intermediate state characterized by rapid kinetics, which lowers the interfacial transport barrier, accelerates interfacial charge transfer, and suppresses parasitic reactions during initial Li deposition, leading to the formation of a thin and organic-rich SEI. With continued cycling, the optimized solvation structure enables uniform lithium deposition and homogeneous SEI evolution, allowing inorganic species to accumulate in a spatially uniform manner while preserving interfacial integrity. As a result, interfacial resistance and charge-transfer activation energy are reduced. Li||Li symmetric cells demonstrate outstanding cycling stability, and Li||LiFePO4 (LFP) full cells achieve excellent rate performance with preserved voltage profiles. Notably, high-loading (11.3 mg cm–2) LFP cathodes deliver stable cycling for 120 cycles at 1.0 C (96.2% retention), outperforming the single-solvent electrolytes. These results establish a molecular-level electrolyte design principle that links solvation regulation, interphase evolution, and high-performance LMBs.",
+      "venue": "ACS Nano",
+      "doi": "10.1021/acsnano.6c17665",
+      "arxiv_id": "",
+      "pdf_url": "",
       "categories": [],
       "title_ko": "",
       "summary": "",
