@@ -12,6 +12,10 @@
    "date": "2026-12-07",
    "topic": "modeling"
   },
+  "arxiv:2601.15942": {
+   "date": "2026-12-21",
+   "topic": "modeling"
+  },
   "arxiv:2602.10236": {
    "date": "2026-12-07",
    "topic": "general"
@@ -234,6 +238,10 @@
   },
   "arxiv:2612.24111": {
    "date": "2026-12-17",
+   "topic": "general"
+  },
+  "arxiv:2612.27833": {
+   "date": "2026-12-21",
    "topic": "general"
   },
   "arxiv:2612.28995": {
@@ -526,6 +534,10 @@
   },
   "t:agenticaiforintelligentbatterymanagementsystemsfromdiagnosistoautonomouscontrol": {
    "date": "2026-11-14",
+   "topic": "modeling"
+  },
+  "t:ahierarchicalbayesianframeworkformodelbasedprognostics": {
+   "date": "2026-12-21",
    "topic": "modeling"
   },
   "t:anadaptivephysicsguidedframeworkforlithiumionbatterytemperatureforecasting": {
@@ -902,6 +914,10 @@
   },
   "t:spectralengineeringofchargelocalizationandworkreliabilityincollectivequantumbatteries": {
    "date": "2026-11-23",
+   "topic": "general"
+  },
+  "t:spectralmechanismsofcharginginatwogiantatomwaveguidequantumbattery": {
+   "date": "2026-12-21",
    "topic": "general"
   },
   "t:speedtopowerdominatesenergycostsforaidatacenterstechnoeconomicanalysisofpoweringaiinthecontinentalunitedstates": {
@@ -4549,6 +4565,64 @@
       "arxiv_id": "",
       "pdf_url": "",
       "categories": [],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   }
+  },
+  "2026-12-21": {
+   "modeling": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "A hierarchical Bayesian framework for model-based prognostics",
+      "url": "https://arxiv.org/abs/2601.15942",
+      "published": "2026-12-19T00:00:00+00:00",
+      "source": "OpenAlex",
+      "authors": [
+       "Xinyu Jia",
+       "Iason Papaioannou",
+       "Dániel Straub"
+      ],
+      "abstract": "In prognostics and health management (PHM) of engineered systems, maintenance decisions ideally are informed by predictions of a system’s remaining useful life (RUL) based on operational data. Model-based prognostics algorithms rely on a parametric model of the system degradation process, whose parameters are learned from real-time operational data collected from the system. However, valuable information may also be available from similar systems or components, but this information is not typically utilized in PHM. In this contribution, we propose a hierarchical Bayesian modelling (HBM) framework for PHM that integrates both operational data and run-to-failure data from similar systems or components. The HBM framework uses hyperparameter distributions learned from data from similar systems or components as priors. It enables efficient updating of predictions as more information becomes available, allowing for an increasingly accurate assessment of the degradation process and its associated variability. The effectiveness of the proposed framework is demonstrated through two experimental applications involving real-world data from crack growth and lithium-ion battery degradation. Results show significant improvements in RUL prediction accuracy and demonstrate how the framework facilitates the management of uncertainty through predictive distributions.",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2601.15942",
+      "pdf_url": "https://arxiv.org/pdf/2601.15942",
+      "categories": [],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   },
+   "general": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Spectral mechanisms of charging in a two-giant-atom waveguide quantum battery",
+      "url": "https://arxiv.org/abs/2612.27833",
+      "published": "2026-12-17T03:35:29+00:00",
+      "source": "arXiv",
+      "authors": [
+       "Xin-Yuan Yang",
+       "Yan Liu",
+       "Wangjun Lu",
+       "Qing-Ao Xiang",
+       "Ya-Ju Song"
+      ],
+      "abstract": "We investigate charging in a quantum battery of two giant atoms coupled to a finite-band coupled-resonator waveguide (CRW) in the single-excitation regime. Projecting the resolvent onto the atomic subspace decomposes the charger-to-battery transfer amplitude into bound-state poles, resonance poles, and a branch-cut contribution. The off-diagonal residues quantify each pole's contribution to excitation transfer, while pole energies and linewidths determine coherent oscillations and radiative decay. At weak coupling and bare resonance, the compact braided geometry supports two narrow resonances on either side of the band-center radiation zero, rather than exact bound states in the continuum (BICs). Their splitting scales as $ΔE\\propto g^2/J$, while their radiative linewidth scales as $Γ\\propto g^6/J^5$, with $g$ the atom-resonator contact coupling and $J$ the CRW hopping amplitude. Thus, $Γ/ΔE\\propto(g/J)^4$; together with their large, nearly opposite transfer residues, this enables nearly complete excitation transfer before appreciable radiative decay. In the lossless-waveguide limit, bound states govern the long-time dynamics, with interference between distinct bound energies sustaining population oscillations. At strong coupling, the coherent sum of four BOC contributions reproduces the post-transient charging dynamics for small coupling-point separations. We further show that, in the dispersive regime, increasing the common detuning can enhance the peak battery population at weak coupling while delaying its occurrence. These results establish a unified spectral description of transient and persistent excitation transfer in waveguide-mediated quantum batteries.",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.27833",
+      "pdf_url": "https://arxiv.org/pdf/2612.27833v1",
+      "categories": [
+       "quant-ph"
+      ],
       "title_ko": "",
       "summary": "",
       "points": [],
