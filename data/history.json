@@ -304,6 +304,10 @@
    "date": "2026-12-20",
    "topic": "modeling"
   },
+  "doi:10.1016/j.ijhydene.2026.159077": {
+   "date": "2026-12-22",
+   "topic": "modeling"
+  },
   "doi:10.1016/j.jpowsour.2026.241725": {
    "date": "2026-10-25",
    "topic": "modeling"
@@ -366,6 +370,10 @@
   },
   "doi:10.1038/s41467-026-79910-x": {
    "date": "2026-11-30",
+   "topic": "general"
+  },
+  "doi:10.1038/s41467-026-81238-5": {
+   "date": "2026-12-22",
    "topic": "general"
   },
   "doi:10.1038/s41598-026-80575-1": {
@@ -610,6 +618,10 @@
   },
   "t:cphastcompositionalporthamiltonianworldmodelsforstructureddynamicstransfer": {
    "date": "2026-12-05",
+   "topic": "modeling"
+  },
+  "t:criticalfactorsgoverningaemwaterelectrolyseranodecatalystlayerperformancethroughmultiscalecomputationalmodelling": {
+   "date": "2026-12-22",
    "topic": "modeling"
   },
   "t:datadrivenpredictivecontrolofbatteryenergystoragewithphysicsinformedsequencemodeling": {
@@ -934,6 +946,10 @@
   },
   "t:structureevolutionandelectrochemicalperformanceoflayeredmetaloxidecathodematerialsforsodiumionandsolidstatebatteriesarev": {
    "date": "2026-11-20",
+   "topic": "general"
+  },
+  "t:synergisticelectrolytenegativeelectrodecodesignfordendritefreeallsolidstatelithiummetalbatteriesunderlowstackpressure": {
+   "date": "2026-12-22",
    "topic": "general"
   },
   "t:timescaleawaresurrogateassistedmultiobjectiveoptimizationofbatterycelldesignforenergydensityfastcharginganddegradation": {
@@ -4546,6 +4562,72 @@
       "categories": [
        "quant-ph"
       ],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   }
+  },
+  "2026-12-22": {
+   "modeling": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Critical factors governing AEM water electrolyser anode catalyst layer performance through multiscale computational modelling",
+      "url": "https://doi.org/10.1016/j.ijhydene.2026.159077",
+      "published": "2026-12-19T00:00:00+00:00",
+      "source": "OpenAlex",
+      "authors": [
+       "Daniel Niblett",
+       "Caillean Alexander Convery",
+       "Matteo Rossini",
+       "Mohamed Mamlouk"
+      ],
+      "abstract": "Anion exchange membrane water electrolysers can operate in different electrolyte (KOH) concentrations and with different catalyst layer compositions. Understanding what conditions result in the lowest overpotential, and the effect of material conductivity, microstructure, and formed bubbles is critical. In this study the nano-morphology of the four phase catalyst layer was reconstructed: metal support, metal oxide, ionomer, and electrolyte. Simulations provided property–structure-relationship design space maps, resolving effective ionic and electronic conductivity and interfacial areas. Ex-situ experiments for ionomer-metal and electrolyte-metal phase pair kinetic properties resulted in 0.02 V deviation in the Tafel slope at 1 M KOH, and a coupled one-dimensional (1D) dynamic two-phase flow, through-plane current conservation model was used to predict the performance of different catalyst layers. The model showed the optimal catalyst layer thickness depends on operating current density and catalyst composition, and the optimal catalyst composition changes with operating electrolyte concentration and under different electronic conductivity.",
+      "venue": "International Journal of Hydrogen Energy",
+      "doi": "10.1016/j.ijhydene.2026.159077",
+      "arxiv_id": "",
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0360319926057162/pdf",
+      "categories": [],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   },
+   "general": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Synergistic electrolyte–negative electrode co-design for dendrite-free all-solid-state lithium metal batteries under low stack pressure",
+      "url": "https://doi.org/10.1038/s41467-026-81238-5",
+      "published": "2026-12-19T00:00:00+00:00",
+      "source": "OpenAlex",
+      "authors": [
+       "Chaochao Wei",
+       "Jiayue Peng",
+       "Tianyu Lei",
+       "Bingkun Hu",
+       "Ranhao Wu",
+       "Pengwen Xiong",
+       "Ben Xu",
+       "Ze Chen",
+       "Yuanhang Wang",
+       "Yang Shao",
+       "Linfeng Peng",
+       "Xi Chen",
+       "Jia Xie",
+       "Liangliang Li"
+      ],
+      "abstract": "Sulfide-based all-solid-state lithium metal batteries offer high energy density and intrinsic safety, yet their practical deployment remains hindered by lithium dendrite growth associated with the negative electrode and grain boundaries. Here we present a synergistic electrolyte–negative-electrode co-design strategy to mitigate dendrite growth. In this strategy, the surfaces of Li 5.5 PS 4.5 Cl 1.5 sulfide electrolyte particles are coated with a thin iodine layer. As a sacrificial agent, iodine reacts with nascent lithium dendrites within the electrolyte separator, limiting their propagation along grain boundaries. In parallel, a lithium metal negative electrode containing small amounts of iodine and indium provides pathways for lithium transport, mitigating vacancy-driven interfacial instability and supporting uniform lithium deposition. The co-design also forms a lithium-iodide-rich solid-electrolyte interphase that stabilizes the electrolyte–electrode interface. The resulting all-solid-state batteries deliver 2500 cycles at 2 C with 70.1% capacity retention under a low stack pressure of 2.5 MPa. These results show that electrolyte–negative-electrode co-design can mitigate lithium dendrite growth associated with both grain boundaries and the negative electrode, supporting stable cycling under low stack pressure.",
+      "venue": "Nature Communications",
+      "doi": "10.1038/s41467-026-81238-5",
+      "arxiv_id": "",
+      "pdf_url": "https://www.nature.com/articles/s41467-026-81238-5_reference.pdf",
+      "categories": [],
       "title_ko": "",
       "summary": "",
       "points": [],
