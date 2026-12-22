@@ -20,6 +20,10 @@
    "date": "2026-12-07",
    "topic": "general"
   },
+  "arxiv:2604.20424": {
+   "date": "2026-12-23",
+   "topic": "general"
+  },
   "arxiv:2608.04690": {
    "date": "2026-12-19",
    "topic": "general"
@@ -238,6 +242,10 @@
   },
   "arxiv:2612.28995": {
    "date": "2026-12-19",
+   "topic": "modeling"
+  },
+  "arxiv:2612.33200": {
+   "date": "2026-12-23",
    "topic": "modeling"
   },
   "doi:10.1002/aenm.71748": {
@@ -756,6 +764,10 @@
    "date": "2026-11-01",
    "topic": "modeling"
   },
+  "t:localexistenceanduniquenessofweaksolutionstothemultidimensionaldoylefullernewmanmodel": {
+   "date": "2026-12-23",
+   "topic": "modeling"
+  },
   "t:machinelearnedmoleculardynamicsrevealstemperaturedependentsolidelectrolyteinterphasechemistryonlithiummetal": {
    "date": "2026-12-09",
    "topic": "general"
@@ -814,6 +826,10 @@
   },
   "t:partiimatchedasymptoticsanalysisforalithiumionbatterywithatornnegativeelectrodetabelucidatingtheimpactoffreeelectrolyter": {
    "date": "2026-12-10",
+   "topic": "general"
+  },
+  "t:phonondrivennonequilibriumtriggersforthermalrunawayinbatteryelectrodes": {
+   "date": "2026-12-23",
    "topic": "general"
   },
   "t:physicsbasedmodelingandvalidationofacommercialgraphitelithiummanganeseironphosphatecylindricalcellbasedonteardownderived": {
@@ -4539,6 +4555,63 @@
       "doi": "10.1038/s41467-026-81238-5",
       "arxiv_id": "",
       "pdf_url": "https://www.nature.com/articles/s41467-026-81238-5_reference.pdf",
+      "categories": [],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   }
+  },
+  "2026-12-23": {
+   "modeling": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Local existence and uniqueness of weak solutions to the multidimensional Doyle-Fuller-Newman model",
+      "url": "https://arxiv.org/abs/2612.33200",
+      "published": "2026-12-20T12:36:44+00:00",
+      "source": "arXiv",
+      "authors": [
+       "Shu Xu"
+      ],
+      "abstract": "Multidimensional formulations of the Doyle-Fuller-Newman model account for in-plane heterogeneities and accommodate complex electrode geometries in lithium-ion cells. Existing well-posedness results for the coupled multiscale system, however, have largely been confined to one macroscopic dimension. We establish local existence and uniqueness of admissible weak solutions with normalized potentials for the full isothermal model on bounded Lipschitz domains in one to three macroscopic dimensions. The analysis allows for discontinuous electrolyte porosity and transport coefficients, as well as spatially nonuniform applied currents that are essentially bounded in time. To preserve continuity of the normal salt flux across material interfaces, we formulate electrolyte diffusion in a porosity-weighted $L^2$ space. Despite the lack of macroscopic smoothing in particle diffusion, an $L^2$ Lipschitz estimate for the reaction current enables a contraction argument for the particle surface concentration. The analysis also yields an equivalent scale-decoupled formulation in which a memory integral replaces the microscopic diffusion equations.",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.33200",
+      "pdf_url": "https://arxiv.org/pdf/2612.33200v1",
+      "categories": [
+       "math.AP",
+       "physics.app-ph"
+      ],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   },
+   "general": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Phonon-driven non-equilibrium triggers for thermal runaway in battery electrodes",
+      "url": "https://arxiv.org/abs/2604.20424",
+      "published": "2026-12-21T00:00:00+00:00",
+      "source": "OpenAlex",
+      "authors": [
+       "Harry Mclean",
+       "Francis Huw Davies",
+       "Ned Thaddeus Taylor",
+       "David W. Horsell",
+       "Steven Paul Hepplestone"
+      ],
+      "abstract": "Thermal runaway in lithium-ion batteries is governed by the poorly understood initiation phase, where localised heating introduces instability. Here, we identify three contributing components to thermal degradation which trigger thermal runaway: decreases in local conductivity, heat capacity changes, and intercalation heating, which increase local temperature and temperature gradients over inter-/intra-grain distances. Using a multiscale framework that links atomistic phonon calculations with grain-resolved thermal modelling, we investigate thermal gradients across grain boundaries arising from external heating events and intercalation-dependent thermal properties of Li x ZrS 2, an example model electrode material. Internal heating events driven by intercalation give rise to thermal fluctuations and local gradients at grain interfaces, inducing mechanical strain through thermal expansion and contributing to sub-grain degradation. These results suggest that thermal instability is sensitive to internal grain architecture and composition, as well as the external environment. Our findings propose material considerations and electrode design strategies for suppressing high-temperature regions and degradation mechanisms to improved battery safety during fast charging.",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2604.20424",
+      "pdf_url": "https://arxiv.org/pdf/2604.20424",
       "categories": [],
       "title_ko": "",
       "summary": "",
