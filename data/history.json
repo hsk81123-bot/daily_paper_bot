@@ -296,6 +296,10 @@
    "date": "2026-12-20",
    "topic": "modeling"
   },
+  "doi:10.1016/j.est.2026.126304": {
+   "date": "2026-12-24",
+   "topic": "modeling"
+  },
   "doi:10.1016/j.ijhydene.2026.159077": {
    "date": "2026-12-22",
    "topic": "modeling"
@@ -415,6 +419,10 @@
   "doi:10.1149/1945-7111/aecfb2": {
    "date": "2026-12-18",
    "topic": "modeling"
+  },
+  "doi:10.1149/1945-7111/aed254": {
+   "date": "2026-12-24",
+   "topic": "general"
   },
   "doi:10.13140/rg.2.2.13155.41763": {
    "date": "2026-11-23",
@@ -539,6 +547,10 @@
   "t:anaidrivendigitaltwinframeworkintegratingmultidomainmanufacturingoperationalandenvironmentaldatathroughphysicsinformedma": {
    "date": "2026-12-16",
    "topic": "modeling"
+  },
+  "t:analysisandpredictionofthecyclelifeofahighcapacityprismaticlithiumionbatteryunderfastchargingconditions": {
+   "date": "2026-12-24",
+   "topic": "general"
   },
   "t:anionimmobilizedfunctionaldielectricframeworkasalicoordinationstructureconverterforstablesolidstatelithiummetalbatteries": {
    "date": "2026-12-16",
@@ -723,6 +735,10 @@
   "t:influenceofsurfaceoxidationontheelectrochemicalbehaviorofcommercialmicrometricsiliconanodesforlithiumionbatteries": {
    "date": "2026-12-18",
    "topic": "general"
+  },
+  "t:integrateddynamicandneuralnetworkmodellingfordesignandstateestimationofpillowplatelatentheatstoragesystems": {
+   "date": "2026-12-24",
+   "topic": "modeling"
   },
   "t:jointelectricitypriceandloadforecastingfordatacenterbatterydispatchusingpolynomialdiffusionmodels": {
    "date": "2026-11-09",
@@ -4531,6 +4547,63 @@
       "doi": "",
       "arxiv_id": "2604.20424",
       "pdf_url": "https://arxiv.org/pdf/2604.20424",
+      "categories": [],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   }
+  },
+  "2026-12-24": {
+   "modeling": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Integrated dynamic and neural network modelling for design and state estimation of pillow plate latent heat storage systems",
+      "url": "https://doi.org/10.1016/j.est.2026.126304",
+      "published": "2026-12-21T00:00:00+00:00",
+      "source": "OpenAlex",
+      "authors": [
+       "Kira Zhmud",
+       "Andrea Vecchi",
+       "Adriano Sciacovelli"
+      ],
+      "abstract": "This work proposes a combined framework coupling a physics-based dynamic model with a recurrent neural network surrogate, using design-stage insight to shape the training of a real-time state-of-charge (SoC) estimator for latent heat thermal energy storage. Design and control stages are physically coupled through system dynamics, yet this coupling is rarely made explicit at the component level. Here, two one-dimensional coupled dynamic models of heat transfer fluid and phase change material resolve the design-relevant parametric response to geometry and operating conditions, while a type of recurrent neural network surrogate, trained using sensitive-region sampling and a monotonicity-constrained loss derived from that response, delivers rapid SoC estimation for control. The framework is assessed on a reference 25 kWh pillow-plate latent heat thermal energy storage unit. Results show that the plate spacing dominates charge and discharge dynamics, while plate height and length act mainly through geometric correction factors; the sensitivity analysis of controlled variables identifies the operating region of highest dynamic sensitivity used to inform the surrogate's training as well as the direction-defining parameter that is used to define the loss function of the surrogate. The data-driven surrogate already achieves good in-distribution accuracy with mean absolute error of 1.1 % and generalizes well: it holds accuracy on unseen ramp and sinusoidal excitation and, without retraining, remains accurate over a plate spacing band of 30-50 mm, degrading sharply below it. Concentrating training data in the identified sensitive region, rather than sampling uniformly, is tested as a way to improve this baseline and instead degrades both accuracy and physical consistency, showing that oversampling by sensitivity is not a reliable training strategy here. A monotonicity-constrained loss derived from the sign of the temperature difference in the thermal energy storage unit is more effective but modest: it steers the surrogate toward the physically correct direction of SoC change at negligible accuracy cost. Overall, a design-informed data-driven SoC estimator already transfers across a band of the design space largely on its own, with the monotonicity constraint offering a small, low-cost refinement rather than the primary source of accuracy or robustness.",
+      "venue": "Journal of Energy Storage",
+      "doi": "10.1016/j.est.2026.126304",
+      "arxiv_id": "",
+      "pdf_url": "",
+      "categories": [],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   },
+   "general": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Analysis and Prediction of the Cycle Life of a High-Capacity Prismatic Lithium-Ion Battery Under Fast Charging Conditions",
+      "url": "https://doi.org/10.1149/1945-7111/aed254",
+      "published": "2026-12-22T00:00:00+00:00",
+      "source": "OpenAlex",
+      "authors": [
+       "Kejun Deng",
+       "Minghui Hu",
+       "Yuemin Zhao",
+       "Chang Li",
+       "Yong Yang",
+       "Di Wu"
+      ],
+      "abstract": "Fast charging accelerates degradation in high-capacity prismatic lithium-ion batteries via nonuniform electrochemical and thermal responses. This work investigates an 88 Ah LiFePO4/graphite battery using a two-dimensional electrochemical–thermal model coupled with an empirical cycle-life model. The model accounts for electrochemical reactions, lithium transport, heat generation, SEI growth, lithium plating and active material degradation. Experiments cover voltage tests at 2-7C, multistage 4C charging cycles, and 5C early cycling validation. The maximum relative voltage error is 1.85%; the maximum capacity-retention prediction errors reach 2.55% (25 °C) and 2.27% (45 °C). Lithium plating, anode film growth and temperature rise dominate capacity loss, and cycle activation energy imposes a stronger influence on degradation prediction than solid-phase ionic conductivity. Extrapolated to 5-7C, the model predicts 86% and 84% capacity retention after 2000 cycles at 25 °C, and 77% and 75% at 45 °C. These findings quantify the effects of charging rate and ambient temperature on capacity retention and support cycle-life assessment and thermal management of high-capacity prismatic batteries.",
+      "venue": "Journal of The Electrochemical Society",
+      "doi": "10.1149/1945-7111/aed254",
+      "arxiv_id": "",
+      "pdf_url": "",
       "categories": [],
       "title_ko": "",
       "summary": "",
