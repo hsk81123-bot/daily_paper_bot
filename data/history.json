@@ -16,6 +16,10 @@
    "date": "2026-12-21",
    "topic": "modeling"
   },
+  "arxiv:2602.01859": {
+   "date": "2026-12-25",
+   "topic": "modeling"
+  },
   "arxiv:2602.10236": {
    "date": "2026-12-07",
    "topic": "general"
@@ -239,6 +243,10 @@
   "arxiv:2612.33200": {
    "date": "2026-12-23",
    "topic": "modeling"
+  },
+  "arxiv:2612.39559": {
+   "date": "2026-12-25",
+   "topic": "general"
   },
   "doi:10.1002/aenm.71748": {
    "date": "2026-10-27",
@@ -563,6 +571,10 @@
   "t:batterybufferedsolidstatetransformersforaidatacentersloadsmoothingshafttorsionandfaultridethrough": {
    "date": "2026-12-03",
    "topic": "general"
+  },
+  "t:bayesianparameterestimationforpredictivemodelingofilluminationdependentcurrentvoltagecurves": {
+   "date": "2026-12-25",
+   "topic": "modeling"
   },
   "t:benchmarkingextendedandunscentedkalmanfiltersforlithiumionbatterystateofchargeestimationagainstaphysicsbasedvirtualcelle": {
    "date": "2026-11-06",
@@ -954,6 +966,10 @@
   },
   "t:unveilingsolidelectrolyteinterphasenanostructuraldoping": {
    "date": "2026-11-18",
+   "topic": "general"
+  },
+  "t:voltagetuningmiscibilityandmechanicalstabilityof3dtransitionmetalsubstitutedlinipo4cathodesfromfirstprinciples": {
+   "date": "2026-12-25",
    "topic": "general"
   }
  },
@@ -4532,6 +4548,63 @@
       "arxiv_id": "",
       "pdf_url": "",
       "categories": [],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   }
+  },
+  "2026-12-25": {
+   "modeling": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Bayesian Parameter Estimation for Predictive Modeling of Illumination-Dependent Current-Voltage Curves",
+      "url": "https://arxiv.org/abs/2602.01859",
+      "published": "2026-12-22T00:00:00+00:00",
+      "source": "OpenAlex",
+      "authors": [
+       "Eunchi Kim",
+       "Thomas Kirchartz"
+      ],
+      "abstract": "Machine learning has made fitting and parameter estimation in solar cells much faster and easier to use. It therefore becomes more important to validate the inferred parameters before using them, for example, as input to feedback algorithms in high-throughput optimization. However, almost every measurement analysis extracts parameters through a model, and inferred values, including those from neural-network surrogate models, depend on the assumptions built into the forward model and the fitting objective and therefore the correctness of the parameters is almost impossible to establish for experimental data. We thus propose predictive power, the ability of a model and its inferred parameters to reproduce data that were not used for fitting, as a pragmatic and quantifiable alternative to validate the inferred parameters. We demonstrate this criterion using light-intensity-dependent current-voltage (J V) characteristics of an organic solar cell (T1:BTP-4F-12) by varying the treatment of dark shunt resistance and the fitting objective (raw J vs shifted current J + J sc). The predictions under illumination conditions beyond the fitting data depend on parameter estimation models, which indicate which physical mechanisms are captured by each model. Moreover, we show that the predictive performance is limited by the information content of the input data. A single dark J V curve alone gives broad posterior distributions of the material parameters and less accurate predictions, whereas adding one illuminated J V curve improves the predictions and narrows the posterior and prediction distribution. These results suggest that predictive power is a practical criterion for comparing parameter estimation models, complementary to goodness of fit.",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2602.01859",
+      "pdf_url": "https://arxiv.org/pdf/2602.01859",
+      "categories": [],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   },
+   "general": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Voltage tuning, miscibility and mechanical stability of 3d transition-metal-substituted LiNiPO$_4$ cathodes from first principles",
+      "url": "https://arxiv.org/abs/2612.39559",
+      "published": "2026-12-23T17:23:18+00:00",
+      "source": "arXiv",
+      "authors": [
+       "Jamal Abou Haibeh",
+       "Félix Therrien",
+       "Mohamed Houache",
+       "Yaser Abu-Lebdeh",
+       "Samuel Huberman"
+      ],
+      "abstract": "Olivine LiNiPO$_4$ could store about 850 Wh kg$^{-1}$, the highest of the phosphate olivines, because its Ni$^{2+}$/Ni$^{3+}$ redox couple lies near 5.1 V. This voltage is above the oxidation limit of common carbonate electrolytes, so the Ni capacity cannot be used in practice. Replacing part of the Ni with another transition metal can lower the voltage, but it can also cost capacity, raise the mixing energy or weaken the lattice. In this study, we compare nine 3d substituents (Sc-Zn) in ordered LiNi$_{1-x}$M$_x$PO$_4$ cells at substitution fractions $x$ = 0.25-1, using density-functional theory with linear-response Hubbard corrections. For each composition, we compute the average voltage, theoretical specific energy, mixing energy, delithiation strain and elastic stability. Fe gives the best balance. At $x$ = 0.50, it lowers the average voltage from 5.10 to 4.42 V and keeps one Li per formula unit. Assuming all the Li is extracted, it stores 744 Wh kg$^{-1}$, 17% more than LiFePO$_4$ computed the same way. Its mixing energy is about half that of Mn or Cr. V lowers the voltage further only if V$^{2+}$ survives synthesis, the Li vacancies that compensate Sc$^{3+}$ and Ti$^{3+}$ cut the capacity, and Cr- and Cu-rich cells are elastically unstable. Screening substituents on voltage, capacity, mixing and elastic stability, rather than on voltage alone, shows which are worth synthesizing.",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.39559",
+      "pdf_url": "https://arxiv.org/pdf/2612.39559v1",
+      "categories": [
+       "cond-mat.mtrl-sci"
+      ],
       "title_ko": "",
       "summary": "",
       "points": [],
