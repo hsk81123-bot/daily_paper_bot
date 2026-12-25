@@ -412,6 +412,10 @@
    "date": "2026-12-18",
    "topic": "modeling"
   },
+  "doi:10.1149/1945-7111/aecfb3": {
+   "date": "2026-12-26",
+   "topic": "modeling"
+  },
   "doi:10.1149/1945-7111/aed254": {
    "date": "2026-12-24",
    "topic": "general"
@@ -470,6 +474,10 @@
   },
   "doi:10.5281/zenodo.24904373": {
    "date": "2026-12-08",
+   "topic": "general"
+  },
+  "doi:10.5281/zenodo.25584358": {
+   "date": "2026-12-26",
    "topic": "general"
   },
   "doi:10.54254/2755-2721/2027.md38851": {
@@ -542,6 +550,10 @@
   },
   "t:analysisandpredictionofthecyclelifeofahighcapacityprismaticlithiumionbatteryunderfastchargingconditions": {
    "date": "2026-12-24",
+   "topic": "general"
+  },
+  "t:analyticalplatingonsetdiffusioninducedfracturemultistageprotocolsuboptimalityandelectrothermalpreheatingboundsforlithium": {
+   "date": "2026-12-26",
    "topic": "general"
   },
   "t:anionimmobilizedfunctionaldielectricframeworkasalicoordinationstructureconverterforstablesolidstatelithiummetalbatteries": {
@@ -826,6 +838,10 @@
   },
   "t:physicsinformedmultiscalelearningundersparsesupervisionforlithiumionbatterystateofhealthestimation": {
    "date": "2026-11-30",
+   "topic": "modeling"
+  },
+  "t:physicsinformedmultitimescaleimpedancefeatureintegrationforrobuststateofhealthestimationoflithiumionbatteries": {
+   "date": "2026-12-26",
    "topic": "modeling"
   },
   "t:polypropylenederivedcarboncappingenablesclosedporeengineeringinbiomassderivedhardcarbonforhighperformancesodiumionbatter": {
@@ -4531,6 +4547,58 @@
       "categories": [
        "cond-mat.mtrl-sci"
       ],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   }
+  },
+  "2026-12-26": {
+   "modeling": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Physics-Informed Multi-Timescale Impedance Feature Integration for Robust State-of-Health Estimation of Lithium-Ion Batteries",
+      "url": "https://doi.org/10.1149/1945-7111/aecfb3",
+      "published": "2026-12-24T00:00:00+00:00",
+      "source": "OpenAlex",
+      "authors": [
+       "Hui Zhou",
+       "Xinlei Xu",
+       "Jie Zhao"
+      ],
+      "abstract": "Accurate state-of-health (SOH) estimation under coupled electrochemical degradation and temperature conditions is important for battery management systems (BMS). Single-source impedance descriptors either compress the spectrum into limited parameters or retain a high-dimensional representation with substantial redundancy. This study develops a physics-informed feature-integration framework that combines three complementary representations derived from the same electrochemical impedance spectroscopy (EIS) measurement: equivalent circuit model (ECM) parameters, distribution of relaxation times (DRT) descriptors, and raw impedance spectra. Permutation importance (PI) is employed to guide feature screening by retaining informative variables and reducing redundancy before regression. The framework is evaluated using open-source aging data from four LiCoO 2 /graphite cells tested at 25 °C and 35 °C. Among the evaluated configurations, the fused Random Forest model achieves an RMSE of 0.491% and R 2 > 0.99, corresponding to a 70.3% reduction in RMSE relative to the ECM-only baseline under the same evaluation conditions. The three representations provide complementary information: ECM parameters describe lumped physical processes, DRT descriptors resolve overlapping relaxation processes, and raw spectra preserve continuous frequency-domain changes. Their integration improves SOH tracking over the tested aging and temperature conditions, while zero-shot transfer to unseen cells remains to be established.",
+      "venue": "Journal of The Electrochemical Society",
+      "doi": "10.1149/1945-7111/aecfb3",
+      "arxiv_id": "",
+      "pdf_url": "",
+      "categories": [],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   },
+   "general": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Analytical Plating-Onset, Diffusion-Induced Fracture, Multi-Stage Protocol Suboptimality, and Electro-Thermal Preheating Bounds for Lithium-Ion Battery Fast Charging",
+      "url": "https://doi.org/10.5281/zenodo.25584358",
+      "published": "2026-12-24T00:00:00+00:00",
+      "source": "OpenAlex",
+      "authors": [
+       "I-Wei Tseng"
+      ],
+      "abstract": "Increasing the fast-charging rate of lithium-ion batteries is fundamentally constrained by anode lithium plating, diffusion-induced particle fracture, thermal runaway, and accelerated solid-electrolyte interphase (SEI) growth, yet many existing fast-charging protocols rely on numerical optimization rather than unified analytical bounds. Within an idealized spherical single-particle electrochemical, linear-elastic mechanical, and lumped Arrhenius thermal framework, this work derives five analytical theorems combining closed-form bounds, asymptotic scaling laws, and implicit optimality conditions that govern plating-free charging limits, stress-induced fracture ceilings, multi-stage protocol suboptimality, electro-thermal stability, and SEI degradation trade-offs. Evaluating spherical Fickian solid diffusion coupled with Butler-Volmer kinetics yields an implicit plating-onset time that bridges quasi-steady and short-time Cottrell scaling, a full-charge constant-current ceiling u_cc* (3.22 C for a representative 5 um graphite particle at 25 C), and a Dirichlet minimum-time lower bound T_min^inf bracketed within 0.17% by two-sided closed-form expressions. Investigating linear-elastic diffusion-induced stress establishes, as a direct consequence of the classical quasi-steady spherical diffusion-induced stress theory, a 3:1 ratio between anode center hydrostatic tensile stress during intercalation and cathode surface tangential stress during deintercalation, defines a dimensionless plating-versus-fracture crossover number Pi_pf, and identifies a parameter-independent spherical-diffusion constant M_cen* = 0.578361 (at tau_cen* = 0.057420) that bounds the peak center deficit of every charging profile whose anode surface stoichiometry is nondecreasing and never exceeds theta_max, and hence yields a rate-independent center-fracture immunity criterion for this surface-tracking class. Tracing M-stage constant-current (MSCC) protocols in the quasi-steady diffusion regime shows via the arithmetic-geometric mean inequality that equal stage durations Delta_tau_k* = (1/15)(eps^(-1/M) - 1) and geometric current steps u_k* = 5(theta_max - theta_0) eps^(k/M) uniquely minimize the quasi-steady charging time with an O(1/M) suboptimality gap, while full-PDE MSCC optimization within the idealized single-particle model confirms that three to five stages remove 86% to 94% of the single-stage charging-time excess over the continuous Dirichlet limit. Solving the Arrhenius-coupled lumped thermal balance reveals that plating-boundary-tracking fast charging exhibits positive thermal feedback whenever twice the solid-diffusion activation energy exceeds the internal-resistance activation energy (2 E_a,d > E_a,r), yielding the classical Semenov tangency temperature T_c of this idealized scaling and critical cooling conductance (hA)_crit (1.132 W/K at 25 C for a 5 Ah cell, verified by direct ODE integration) alongside a strictly convex total-time preheating law that cuts -10 C charging time by 5.25x to 14.87x. Examining the interplay between Arrhenius SEI growth and diffusion-limited charging duration establishes the activation-energy crossover E_a,sei < p E_a,d and a closed-form critical thermal-transient exposure coefficient c_tr,crit below which elevated-temperature charging reduces per-charge SEI fade and attains a unique interior optimum T_sei* (35.27 C at c_tr = 4.0 s/K), whereas slower cooling or parabolic kinetics (p = 0.5) invert the trend. Numerical verification across direct finite-volume PDE solvers, spectral eigenfunction sums, nonlinear optimization, and stiff ODE integration confirms the analytical identities, bounds, and stability boundaries reported here, to the stated numerical tolerances, in pure CPU-based Python without experimental cell fabrication or cycle testing. Given the idealized single-particle and lumped-thermal assumptions—omitting electrolyte concentration gradients, porous-electrode inhomogeneity, and multi-phase graphite staging—these analytical bounds provide transparent first-order design ceilings and benchmark checks for physics-based battery management systems. All derivations and numerical verifications are based on idealized CPU-only single-particle spherical-diffusion, linear-elastic stress, and lumped Arrhenius electro-thermal models in Python; no cell fabrication, electrochemical cycling, or calorimetry measurement is claimed. Code and data are available from the author on request.",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.25584358",
+      "arxiv_id": "",
+      "pdf_url": "https://zenodo.org/records/25584359/files/paper.pdf",
+      "categories": [],
       "title_ko": "",
       "summary": "",
       "points": [],
