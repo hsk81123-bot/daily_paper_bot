@@ -240,6 +240,14 @@
    "date": "2026-12-25",
    "topic": "general"
   },
+  "arxiv:2612.40157": {
+   "date": "2026-12-27",
+   "topic": "general"
+  },
+  "arxiv:2612.40257": {
+   "date": "2026-12-27",
+   "topic": "modeling"
+  },
   "doi:10.1002/aenm.71856": {
    "date": "2026-11-28",
    "topic": "general"
@@ -367,6 +375,10 @@
   "doi:10.1103/1l87-5hzr": {
    "date": "2026-11-05",
    "topic": "general"
+  },
+  "doi:10.1109/jiot.2026.3733382": {
+   "date": "2026-12-27",
+   "topic": "modeling"
   },
   "doi:10.1109/tte.2026.3734031": {
    "date": "2026-11-19",
@@ -740,6 +752,10 @@
    "date": "2026-11-17",
    "topic": "general"
   },
+  "t:learningoptimaltransferpathsforgradualdomainadaptationviareinforcementlearning": {
+   "date": "2026-12-27",
+   "topic": "modeling"
+  },
   "t:linearmodelingofhybridshipboardpowersystemsunderpulsedpowerloadoperation": {
    "date": "2026-11-17",
    "topic": "modeling"
@@ -846,6 +862,10 @@
   },
   "t:quantifyingtheinplanepermeabilityofbatteryelectrodestodeepenthemechanisticunderstandingofelectrolytemotioninducedsaltinh": {
    "date": "2026-12-04",
+   "topic": "general"
+  },
+  "t:quantumlimitsonthechargingwaveformofbatteries": {
+   "date": "2026-12-27",
    "topic": "general"
   },
   "t:ramansignaturesoflithiumiondynamicsinllzogarnetelectrolytesatomisticinsightsfrommdramancalculations": {
@@ -4523,6 +4543,78 @@
       "arxiv_id": "",
       "pdf_url": "https://zenodo.org/records/25584359/files/paper.pdf",
       "categories": [],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   }
+  },
+  "2026-12-27": {
+   "modeling": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Learning Optimal Transfer Paths for Gradual Domain Adaptation via Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.40257",
+      "published": "2026-12-24T03:46:07+00:00",
+      "source": "arXiv",
+      "authors": [
+       "Hanbing Liu",
+       "Huaze Tang",
+       "Yansong Du",
+       "Xun Guan",
+       "Yang Cao",
+       "Xuan Zhang",
+       "Jian Song",
+       "Xiao-Ping Zhang",
+       "Yang Li"
+      ],
+      "abstract": "Selecting an optimal transfer path, defined by which intermediate domains to visit and in what order, is crucial yet underexplored in Gradual Domain Adaptation (GDA), as it strongly influences stability, efficiency, and final accuracy. Prior works typically fix both the number and the ordering of domains, leading to a tradeoff between adaptation efficiency and cumulative error. To address this limitation, we formulate path learning as a sequential decision problem and propose a reinforcement learning (RL) framework that dynamically selects intermediate domains during training. Our method uses an unsupervised surrogate reward based on Wasserstein distances between disentangled latent embeddings, enabling policy learning without target labels. We estimate the optimal number of intermediate domains via inter-domain Wasserstein distances and encode this estimate as a reward prior, discouraging both overly sparse and overly dense paths. A continuous self-training mechanism further refines the model on each selected domain, jointly improving path quality and predictive performance. Extensive experiments on both a simple dataset (Rotated MNIST) and two real-world benchmarks (ADNI for medical imaging and a battery capacity dataset) show consistent gains over GDA baselines. Across classification and regression tasks, our method attains high predictive accuracy and yields compact, effective transfer paths, indicating that path-aware RL improves continuous adaptation.",
+      "venue": "arXiv",
+      "doi": "10.1109/jiot.2026.3733382",
+      "arxiv_id": "2612.40257",
+      "pdf_url": "https://arxiv.org/pdf/2612.40257v1",
+      "categories": [
+       "cs.LG"
+      ],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   },
+   "general": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Quantum limits on the charging waveform of batteries",
+      "url": "https://arxiv.org/abs/2612.40157",
+      "published": "2026-12-24T01:44:03+00:00",
+      "source": "arXiv",
+      "authors": [
+       "Shoukang Chang",
+       "Hui Cao",
+       "Wei Ye",
+       "Huan Zhang",
+       "Ying Xia",
+       "Yingying Zhang",
+       "Lu Qin",
+       "Wuming Liu",
+       "Shao-Ming Fei",
+       "Zunlue Zhu",
+       "Xingdong Zhao"
+      ],
+      "abstract": "How rapidly can the charging power of a quantum battery change? We establish a hierarchy of matrix and scalar bounds on the charging waveform by jointly constraining successive time derivatives of the stored energy. We derive their saturation conditions and show how invariant observables can tighten these bounds. In a three-level battery with a dark state, the power and its rate of change jointly saturate the second-order scalar bound even when the power is far below the corresponding first-order bound. For this protocol, the minimum order required for saturation varies from two to four during charging process.",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.40157",
+      "pdf_url": "https://arxiv.org/pdf/2612.40157v1",
+      "categories": [
+       "quant-ph"
+      ],
       "title_ko": "",
       "summary": "",
       "points": [],
