@@ -240,6 +240,10 @@
    "date": "2026-12-27",
    "topic": "modeling"
   },
+  "doi:10.1002/advs.79340": {
+   "date": "2026-12-28",
+   "topic": "general"
+  },
   "doi:10.1002/aenm.71856": {
    "date": "2026-11-28",
    "topic": "general"
@@ -460,6 +464,10 @@
    "date": "2026-11-28",
    "topic": "modeling"
   },
+  "doi:10.36948/ijfmr.2026.v08i06.95010": {
+   "date": "2026-12-28",
+   "topic": "modeling"
+  },
   "doi:10.47577/technium.v31i.13874": {
    "date": "2026-11-06",
    "topic": "modeling"
@@ -554,6 +562,10 @@
   },
   "t:aphysicsbasedreducedordermodelforbatteryvoltageandstateofchargeprediction": {
    "date": "2026-11-24",
+   "topic": "modeling"
+  },
+  "t:artificialintelligencebasedbatterymanagementsystemsforelectricvehiclesstateestimationmachinelearningthermalmanagementand": {
+   "date": "2026-12-28",
    "topic": "modeling"
   },
   "t:athermodynamicallyconsistentmodelofarechargeablesaltinpolyelectrolytebattery": {
@@ -923,6 +935,10 @@
   "t:stekstructuralterrainenhancedkoopmaninspiredcrosschannelregularizationforretrospectivebatterymultitargetestimation": {
    "date": "2026-11-07",
    "topic": "modeling"
+  },
+  "t:stericelectronicengineeringofafluorinatednitrilesolventenablessolvationregulatedinterphasesforanodefreelithiummetalbatte": {
+   "date": "2026-12-28",
+   "topic": "general"
   },
   "t:structureevolutionandelectrochemicalperformanceoflayeredmetaloxidecathodematerialsforsodiumionandsolidstatebatteriesarev": {
    "date": "2026-11-20",
@@ -4533,6 +4549,74 @@
       "categories": [
        "quant-ph"
       ],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   }
+  },
+  "2026-12-28": {
+   "modeling": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Artificial Intelligence Based Battery Management Systems for Electric Vehicles: State Estimation, Machine Learning, Thermal Management and safety",
+      "url": "https://doi.org/10.36948/ijfmr.2026.v08i06.95010",
+      "published": "2026-12-26T00:00:00+00:00",
+      "source": "OpenAlex",
+      "authors": [
+       "Anjit Kumar",
+       "Chethan R H",
+       "Jayanth -",
+       "Sudeep -"
+      ],
+      "abstract": "Electric vehicles (EVs) have lithium ion battery packs, which are controlled by a battery management system (BMS). The BMS can improve both safety and performance of the battery pack by performing various control functions on individual cells. To evaluate battery condition, the BMS measures battery pack cell voltage, current, and temperature, to estimate other parameters like State of Charge (SOC), State of Health (SOH), State of Power (SOP), and Remaining Useful Life (RUL). This paper reviews different methods of calculating battery SOC, SOH, and RUL. Use of these methods for fault detection of the battery pack is also discussed along with ways of interfacing these methods with thermal management systems of the pack. Generally real time BMS employ equivalent circuit models and use the Kalman filtering method. Machine learning techniques are employed to estimate state of degradation of the battery pack. To obtain high precision estimates of SOC and SOH, these methods are combined, however the model parameters can be variable, being dependent on battery chemistry, and other parameters. As such, some improvement of this technology is required to adapt it to other battery chemistries, to perform online tests of the system, and to further explain the results to the user to reduce user concern. Thus we describe a multi task BMS in this paper to overcome the previously mentioned limitations. Index Terms—Battery management system, electric vehicles, artificial intelligence, machine learning, state of charge, state of health.",
+      "venue": "International Journal For Multidisciplinary Research",
+      "doi": "10.36948/ijfmr.2026.v08i06.95010",
+      "arxiv_id": "",
+      "pdf_url": "",
+      "categories": [],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   },
+   "general": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Steric–Electronic Engineering of a Fluorinated Nitrile Solvent Enables Solvation‐Regulated Interphases for Anode‐Free Lithium Metal Batteries",
+      "url": "https://doi.org/10.1002/advs.79340",
+      "published": "2026-12-25T00:00:00+00:00",
+      "source": "OpenAlex",
+      "authors": [
+       "Ayenew Meniber Mihiretu",
+       "Kassie Nigus Shitaw",
+       "Abebe Taye Fenta",
+       "Liyew Yizengaw Yitayih",
+       "Siyanand Kumar Chaudhary",
+       "Teshome Gonfa",
+       "Felika Valencia",
+       "Tzu‐Ting Hung",
+       "Teklay Mezgebe Hagos",
+       "C Weng",
+       "Sheng‐Chiang Yang",
+       "Bereket Woldegbreal Taklu",
+       "Yosef Nikodimos",
+       "She‐Huang Wu",
+       "Wei-Nien Joe Su",
+       "Bing‐Joe Hwang"
+      ],
+      "abstract": "Electrolyte engineering is essential for stabilizing the solid electrolyte interphase (SEI) in anode-free lithium metal batteries (AFLMBs). Strongly solvating ethers favor solvent-derived interphases, whereas weakly solvating fluorinated systems suppress decomposition but compromise salt solubility and ionic transport. Balancing Li+ solvation with weakened solvent coordination therefore remains a molecular design challenge. Herein, a novel fluorinated nitrile solvent, 3-((1,3-difluoropropan-2-yl)oxy)propanenitrile (DFPPN), is reported. Its sterically tuned polar nitrile group, non-α fluorination, and reduced α-hydrogen content enable salt dissolution while attenuating Li+-solvent coordination and parasitic reactivity. Accordingly, a fluorinated nitrile-based localized high-concentration electrolyte (FN-LHCE; 1.0 m lithium bis(fluorosulfonyl)imide (LiFSI) in DFPPN/1,1,2,2-tetrafluoroethyl 2,2,3,3-tetrafluoropropyl ether (TTE) (1:3, v/v)) is introduced. FN-LHCE increases anion coordination around Li+ and lowers the Li nucleation overpotential to 68.4 mV, compared with 155.9 mV for D-LHCE. The average CEs of FN-LHCE and D-LHCE are 99.73% and 99.06%, respectively, in Li||Cu cells over 160 cycles, and 99.53% and 98.20% in Cu||NMC532 pouch cells over 100 cycles. Decoupling analysis reveals suppressed irreversible Li loss and interfacial cross-talk, with FN-LHCE delivering 71.3% capacity retention after 100 cycles versus 53.8% for D-LHCE. This work establishes steric-electronic solvent tuning as a powerful molecular design strategy to regulate solvation and stabilize electrode-electrolyte interphases.",
+      "venue": "Advanced Science",
+      "doi": "10.1002/advs.79340",
+      "arxiv_id": "",
+      "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/advs.79340",
+      "categories": [],
       "title_ko": "",
       "summary": "",
       "points": [],
