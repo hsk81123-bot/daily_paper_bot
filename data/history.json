@@ -308,6 +308,10 @@
    "date": "2026-11-06",
    "topic": "general"
   },
+  "doi:10.1021/acsenergylett.6c02497": {
+   "date": "2026-12-30",
+   "topic": "general"
+  },
   "doi:10.1021/acsenergylett.6c02501": {
    "date": "2026-12-16",
    "topic": "general"
@@ -411,6 +415,10 @@
   "doi:10.21203/rs.3.rs-11728990/v1": {
    "date": "2026-12-12",
    "topic": "general"
+  },
+  "doi:10.21203/rs.3.rs-11848030/v1": {
+   "date": "2026-12-30",
+   "topic": "modeling"
   },
   "doi:10.26434/chemrxiv.15014116/v1": {
    "date": "2026-12-18",
@@ -680,6 +688,10 @@
    "date": "2026-11-07",
    "topic": "general"
   },
+  "t:highionicconductivityatlowstackpressureinaluminumoxychlorideelectrolytesforallsolidstatebatteries": {
+   "date": "2026-12-30",
+   "topic": "general"
+  },
   "t:howanioncompositiongovernsstructuralframeworksandliiontransportinoxychloridesolidstateelectrolytes": {
    "date": "2026-11-13",
    "topic": "general"
@@ -915,6 +927,10 @@
   "t:synergisticelectrolytenegativeelectrodecodesignfordendritefreeallsolidstatelithiummetalbatteriesunderlowstackpressure": {
    "date": "2026-12-22",
    "topic": "general"
+  },
+  "t:thermalmodelrepresentationandmaximumcoretemperaturepredictionsinaforcedaircooled4680batterymodule": {
+   "date": "2026-12-30",
+   "topic": "modeling"
   },
   "t:timescaleawaresurrogateassistedmultiobjectiveoptimizationofbatterycelldesignforenergydensityfastcharginganddegradation": {
    "date": "2026-12-13",
@@ -4453,6 +4469,75 @@
       "doi": "10.1002/advs.79340",
       "arxiv_id": "",
       "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/advs.79340",
+      "categories": [],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   }
+  },
+  "2026-12-30": {
+   "modeling": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Thermal-Model Representation and Maximum Core-Temperature Predictions in a Forced-Air-Cooled 4680 Battery Module",
+      "url": "https://doi.org/10.21203/rs.3.rs-11848030/v1",
+      "published": "2026-12-28T00:00:00+00:00",
+      "source": "OpenAlex",
+      "authors": [
+       "Wajih Nazim Kamal",
+       "Aydin Ulus",
+       "Nick Z. Allen",
+       "Young Jik Youn",
+       "Kyosung Choo"
+      ],
+      "abstract": "The maximum temperature predicted for an air-cooled battery module depends on how each cell is represented in the thermal model. This study compares three representations of 4680 cylindrical lithium-ion cells in a forced-air-cooled 4 × 4 module: a homogeneous isotropic cell (ISO), a homogeneous orthotropic cell (ORT), and a reference cell (REF) with separate battery-body, can and positive-terminal regions. Fifteen steady three-dimensional conjugate heat-transfer simulations were run at inlet velocities of 1.0–3.0 m s⁻¹ with 6 W of heat generation per cell. The ISO conductivity was fitted to 1.8 W m⁻¹ K⁻¹ in a single-cell REF calculation at 2.0 m s⁻¹. The mean absolute difference from REF in module maximum core temperature was 1.18 K for ISO and 5.45 K for ORT. ORT was 4.28–6.68 K below REF at every velocity and was lower than REF at every cell position examined. The ISO error changed sign with airflow, from + 1.23 K at 1.5 m s⁻¹ to − 1.82 K at 3.0 m s⁻¹. Power-law fits of the maximum temperature rise against inlet velocity gave exponents of 0.645 for ISO, 0.632 for ORT and 0.560 for REF, so the reference cell responds more weakly to airflow than either homogeneous cell. The agreement obtained from the single-cell ISO calibration varied with module airflow velocity. ORT predicted lower maximum core temperatures than REF at all five tested velocities. Steady CFD predictions differed from published 1C forced-air measurements in the same duct by 1.66 K on average.",
+      "venue": "Research Square",
+      "doi": "10.21203/rs.3.rs-11848030/v1",
+      "arxiv_id": "",
+      "pdf_url": "",
+      "categories": [],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   },
+   "general": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "High Ionic Conductivity at Low Stack Pressure in Aluminum Oxychloride Electrolytes for All-Solid-State Batteries",
+      "url": "https://doi.org/10.1021/acsenergylett.6c02497",
+      "published": "2026-12-28T00:00:00+00:00",
+      "source": "OpenAlex",
+      "authors": [
+       "Shuting Kong",
+       "Yanbo Li",
+       "Tianyu Guan",
+       "Fangchang Zhang",
+       "Qichong Yuan",
+       "Mingwei Liu",
+       "Yu Liu",
+       "Hanbo Yang",
+       "Yujie Yan",
+       "Yulin Cao",
+       "Yingzhi Li",
+       "Yun Yan",
+       "Xingqun Liao",
+       "Lipeng Zhang",
+       "Huanzhu Lv",
+       "Zhouguang Lu"
+      ],
+      "abstract": "The development of halide solid electrolytes (HSEs) with high ionic conductivity at low stack pressure (LSP) is essential for the practical deployment of all-solid-state batteries (ASSBs). In this work, via a dual-Ta-source synergy, we introduce Ta2O5 to form amorphous oxyhalide heterointerfaces in LACO (AlCl3–0.5Li2CO3), and further introduce TaCl5 to enrich these interfaces while establishing percolated pathways for fast Li+ transport and particle compliance. The Ta2O5-LATCO (0.25Ta2O5–0.6AlCl3–0.4TaCl5–0.5Li2CO3) achieves an ionic conductivity of 2.0 mS cm–1 at room temperature and maintains 1.5 mS cm–1 under an LSP of 5 MPa. Furthermore, the assembled Li–In | Li6PS5Cl | Ta2O5-LATCO | LiNi0.8Co0.1Mn0.1O2 ASSBs demonstrate robust long-term cycling stability under 10 MPa, retaining 81.1% of their initial capacity after 1300 cycles at 2 C. This work proposes a strategy for designing HSEs with coupled fast-ion transport and improved interfacial adaptability for LSP ASSBs.",
+      "venue": "ACS Energy Letters",
+      "doi": "10.1021/acsenergylett.6c02497",
+      "arxiv_id": "",
+      "pdf_url": "",
       "categories": [],
       "title_ko": "",
       "summary": "",
