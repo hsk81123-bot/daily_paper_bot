@@ -232,6 +232,14 @@
    "date": "2026-12-27",
    "topic": "modeling"
   },
+  "arxiv:2612.44119": {
+   "date": "2026-12-31",
+   "topic": "modeling"
+  },
+  "arxiv:2612.44188": {
+   "date": "2026-12-31",
+   "topic": "general"
+  },
   "doi:10.1002/advs.79340": {
    "date": "2026-12-28",
    "topic": "general"
@@ -568,6 +576,10 @@
    "date": "2026-11-06",
    "topic": "modeling"
   },
+  "t:bestp2daconservativeadmissibilitypreservingcranknicolsonsolverwithstaggeredthermalcouplingforelectrothermallithiumionbat": {
+   "date": "2026-12-31",
+   "topic": "modeling"
+  },
   "t:closedloopdiscoveryoffluorinatedelectrolyteadditivesforhighvoltagelithiummetalbatterieswithexpertguidedlargelanguagemode": {
    "date": "2026-12-01",
    "topic": "general"
@@ -751,6 +763,10 @@
   "t:marsfeatureguidedphysicsinformeddeeplearningforrealtimebatteryhealthandlifetimeprediction": {
    "date": "2026-11-19",
    "topic": "modeling"
+  },
+  "t:mechanismawarecycleskippingwithdiscrepancycorrectionforbayesiancalibrationoflithiumionbatterydegradationmodels": {
+   "date": "2026-12-31",
+   "topic": "general"
   },
   "t:microreactorassistedinsituladopedlatpcompositesolidelectrolytewithenhancedionicconductivityandinterfacialstabilityforqua": {
    "date": "2026-11-16",
@@ -4459,6 +4475,62 @@
       "arxiv_id": "",
       "pdf_url": "",
       "categories": [],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   }
+  },
+  "2026-12-31": {
+   "modeling": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "BEST-P2D: A conservative, admissibility-preserving Crank-Nicolson solver with staggered thermal coupling for electrothermal lithium-ion battery models",
+      "url": "https://arxiv.org/abs/2612.44119",
+      "published": "2026-12-28T02:19:56+00:00",
+      "source": "arXiv",
+      "authors": [
+       "Jung-Il Choi"
+      ],
+      "abstract": "We present BEST-P2D (Battery Evaluation and Simulation Tool for P2D models), a linearly implicit solver for thermally coupled pseudo-two-dimensional (P2D) battery models. Conservative finite volumes resolve through-thickness transport and radial particle diffusion, and staggered Crank-Nicolson integration couples electrochemical and thermal updates. A single source linearization forms a four-field increment system. Exact block-LU reduction yields a two-potential Schur system without nonlinear iteration or an additional splitting approximation. Physical-increment reconstruction and acceptance tests keep accepted concentrations within their open domains without clipping. Under regularity and nonsingularity assumptions, we prove single-linearization consistency and second-order temporal convergence on regular constant-step intervals at fixed spatial resolution. With exact linear solves and no optional mass modification, the assembled mass balances preserve discrete total-lithium inventory at every accepted step. Temporal and proportional spatial refinement show second-order accuracy for all five monitored variables. In full 1C discharge comparisons, the root-mean-square voltage difference from a converged frozen-coefficient Newton reference decreases at approximately second order over the fine-step sequence, while BEST-P2D uses 50-77% fewer structured solves across the tested step sizes. Matched-grid cross-code and experimental comparisons distinguish implementation agreement from model-measurement discrepancy. Across 36 rate-temperature conditions, BEST-P2D gives 35 admissible cutoffs and one bounded stop, compared with 33 cutoffs and 3 bounded stops for the direct-concentration variant. These results support second-order accuracy, lower structured-solve work, and improved clipping-free accepted-state robustness with bounded termination near electrolyte depletion.",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.44119",
+      "pdf_url": "https://arxiv.org/pdf/2612.44119v1",
+      "categories": [
+       "physics.comp-ph"
+      ],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   },
+   "general": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Mechanism-aware cycle skipping with discrepancy correction for Bayesian calibration of lithium-ion battery degradation models",
+      "url": "https://arxiv.org/abs/2612.44188",
+      "published": "2026-12-28T03:35:08+00:00",
+      "source": "arXiv",
+      "authors": [
+       "Kyeongeun Cho",
+       "Kyunghyun Kim",
+       "Jung-Il Choi"
+      ],
+      "abstract": "Bayesian calibration of lithium-ion battery degradation models requires repeated lifetime simulations, making the forward solver a major computational bottleneck. We develop mechanism-aware cycle skipping (MACS) with iterative discrepancy correction for a single-particle model with electrolyte dynamics and coupled degradation mechanisms. MACS combines reduced evolution laws for slow degradation states with lithium-inventory corrections and periodically resolved anchor cycles. In nominal repeated-cycle tests, capacity errors at resolved cycles remain below 0.2%, with per-evaluation speedups of 4.1-15.1x. Iterative mean correction accounts for the remaining solver discrepancy by updating its value at posterior estimates. In a synthetic case, two additional reference evaluations bring the accelerated posterior for the loss-of-active-material parameter closer to the posterior obtained with the cycle-resolved solver. Capacity-loss measurements from an LG M50T cell provide more information about the effective solid-electrolyte-interphase growth parameter than about the dead-lithium conversion and crack-growth parameters. The framework combines mechanism-specific acceleration with local error correction to provide a computationally efficient approach to approximate Bayesian calibration of coupled battery degradation models.",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.44188",
+      "pdf_url": "https://arxiv.org/pdf/2612.44188v1",
+      "categories": [
+       "physics.comp-ph"
+      ],
       "title_ko": "",
       "summary": "",
       "points": [],
