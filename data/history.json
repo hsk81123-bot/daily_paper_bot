@@ -360,6 +360,10 @@
    "date": "2026-12-14",
    "topic": "general"
   },
+  "doi:10.1039/d6ee05523k": {
+   "date": "2027-01-01",
+   "topic": "general"
+  },
   "doi:10.1103/1l87-5hzr": {
    "date": "2026-11-05",
    "topic": "general"
@@ -423,6 +427,10 @@
   "doi:10.26434/chemrxiv.15014116/v1": {
    "date": "2026-12-18",
    "topic": "general"
+  },
+  "doi:10.32604/ee.2026.077085": {
+   "date": "2027-01-01",
+   "topic": "modeling"
   },
   "doi:10.32628/ijsrst13132642": {
    "date": "2026-11-22",
@@ -832,6 +840,10 @@
    "date": "2026-12-19",
    "topic": "general"
   },
+  "t:reactionprioritygatingenablesionicliquidelectrolytesfor80clithiummetalbatteries": {
+   "date": "2027-01-01",
+   "topic": "general"
+  },
   "t:reliabilityawareadaptivestatespacemodelingforekfbasedsocestimationinpvbess": {
    "date": "2026-12-08",
    "topic": "modeling"
@@ -911,6 +923,10 @@
   "t:synergisticelectrolytenegativeelectrodecodesignfordendritefreeallsolidstatelithiummetalbatteriesunderlowstackpressure": {
    "date": "2026-12-22",
    "topic": "general"
+  },
+  "t:thermalelectricalmodelingandcomparativeanalysisofpowerpredictionforbifacialandmonofacialphotovoltaics": {
+   "date": "2027-01-01",
+   "topic": "modeling"
   },
   "t:thermalmodelrepresentationandmaximumcoretemperaturepredictionsinaforcedaircooled4680batterymodule": {
    "date": "2026-12-30",
@@ -4455,6 +4471,77 @@
       "categories": [
        "physics.comp-ph"
       ],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   }
+  },
+  "2027-01-01": {
+   "modeling": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Thermal-Electrical Modeling and Comparative Analysis of Power Prediction for Bifacial and Monofacial Photovoltaics",
+      "url": "https://doi.org/10.32604/ee.2026.077085",
+      "published": "2027-01-01T00:00:00+00:00",
+      "source": "OpenAlex",
+      "authors": [
+       "Man Fan",
+       "Yifang Li",
+       "Yang Qiao",
+       "Yin Zhang",
+       "Bowen Xu",
+       "Xiangfei Kong",
+       "Han Li",
+       "Ramy Rabie",
+       "Tamer Mohamed Mansour"
+      ],
+      "abstract": "Bifacial photovoltaic (bPV) harnesses solar energy from both sides, significantly enhancing power generation. However, accurate and rapid power estimation for bPV remains challenging as most research has focused on monofacial photovoltaic (mPV). Unlike mPV, the power output of bPV is significantly influenced by complex thermal behavior due to bilateral energy absorption, necessitating models coupling thermal and electrical performance. This study firstly tested the thermal and electrical properties of mPV and bPV under various meteorological conditions. Five power estimation models were then developed and compared, including two linear models, two simplified single-diode models (SDM), and one complete SDM. Crucially, the module temperature was calculated using multiple empirical formulas that incorporated both unilateral and bilateral irradiance inputs to better represent the distinct thermal environments. For mPV, the predicted power errors ranged from 2.94 to 33.72 W (−23.21% to 6.36%) relative to a peak power of 389.82 W. For bPV, errors ranged from 1.88 to 35.36 W (−23.28% to 0.26%) relative to a peak power of 399.30 W. Analysis revealed that the accuracy of power prediction was highly sensitive to the method of temperature estimation, underscoring the importance of thermal modeling. Among the models, the complete SDM demonstrated the most robust performance for bPV, effectively handling the interplay between bilateral irradiance and the resulting thermal state, with error variations maintained within 11.19 to 12.91 W (19.79% to 37.96%) across different parameter sets.",
+      "venue": "Energy Engineering",
+      "doi": "10.32604/ee.2026.077085",
+      "arxiv_id": "",
+      "pdf_url": "https://cdn.techscience.cn/files/onlinefirst/2026/3.16/TSP_EE_77085/TSP_EE_77085.pdf",
+      "categories": [],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   },
+   "general": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Reaction-priority gating enables ionic-liquid electrolytes for 80 °C lithium metal batteries",
+      "url": "https://doi.org/10.1039/d6ee05523k",
+      "published": "2027-01-01T00:00:00+00:00",
+      "source": "OpenAlex",
+      "authors": [
+       "Yixiong Peng",
+       "Yangyang Liu",
+       "Qiuping Cheng",
+       "Maoyi Yi",
+       "Jie Zhao",
+       "Jiayi Zheng",
+       "Xia Ma",
+       "Mingwang Fang",
+       "宋忠孝",
+       "Xingxing Jiao",
+       "Yu Han",
+       "郑春满",
+       "Shujiang Ding",
+       "Qingpeng Guo"
+      ],
+      "abstract": "High-temperature battery failure is governed not only by bulk stability but by competing interfacial reactions. Reaction-priority gating enables complementary SEI/CEI formation, suppressing current localization and parasitic chemistry at 80 °C.",
+      "venue": "Energy & Environmental Science",
+      "doi": "10.1039/d6ee05523k",
+      "arxiv_id": "",
+      "pdf_url": "",
+      "categories": [],
       "title_ko": "",
       "summary": "",
       "points": [],
