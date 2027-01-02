@@ -28,6 +28,10 @@
    "date": "2026-12-23",
    "topic": "general"
   },
+  "arxiv:2606.29935": {
+   "date": "2027-01-02",
+   "topic": "modeling"
+  },
   "arxiv:2608.04690": {
    "date": "2026-12-19",
    "topic": "general"
@@ -230,6 +234,10 @@
   },
   "arxiv:2612.44188": {
    "date": "2026-12-31",
+   "topic": "general"
+  },
+  "arxiv:2612.49080": {
+   "date": "2027-01-02",
    "topic": "general"
   },
   "doi:10.1002/advs.79340": {
@@ -496,6 +504,10 @@
    "date": "2026-12-10",
    "topic": "modeling"
   },
+  "t:aconsistenttransitionmodelforbi05na05tio3basedontemperaturedependentstructuralandelectricalproperties": {
+   "date": "2027-01-02",
+   "topic": "modeling"
+  },
   "t:adaptivereliabilityreservesforresidentialbatteryfleets": {
    "date": "2026-11-27",
    "topic": "general"
@@ -727,6 +739,10 @@
   "t:linearmodelingofhybridshipboardpowersystemsunderpulsedpowerloadoperation": {
    "date": "2026-11-17",
    "topic": "modeling"
+  },
+  "t:lithiumionbatterymeasurementsshapelearningandlearningshapestheirpredictivevalue": {
+   "date": "2027-01-02",
+   "topic": "general"
   },
   "t:localexistenceanduniquenessofweaksolutionstothemultidimensionaldoylefullernewmanmodel": {
    "date": "2026-12-23",
@@ -4456,6 +4472,66 @@
       "arxiv_id": "",
       "pdf_url": "",
       "categories": [],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   }
+  },
+  "2027-01-02": {
+   "modeling": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "A consistent transition model for Bi 0.5 Na 0.5 TiO 3 based on temperature-dependent structural and electrical properties",
+      "url": "https://arxiv.org/abs/2606.29935",
+      "published": "2027-01-01T00:00:00+00:00",
+      "source": "OpenAlex",
+      "authors": [
+       "Thomas Fourgassie",
+       "Omar Ibder",
+       "Cosme Milesi-Brault",
+       "Anna Katharina Ott",
+       "Éric Le Bourhis",
+       "Pascal Andreazza",
+       "Pierre‐Eymeric Janolin",
+       "Cécile Autret-Lambert"
+      ],
+      "abstract": "Bi 0.5 Na 0.5 TiO 3 (BNT)-based solid solutions are promising parent materials for lead-free dielectric capacitors, thanks to their high recoverable energy densities and breakdown strengths.",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2606.29935",
+      "pdf_url": "https://arxiv.org/pdf/2606.29935",
+      "categories": [],
+      "title_ko": "",
+      "summary": "",
+      "points": [],
+      "why": ""
+     }
+    ]
+   },
+   "general": {
+    "digest": "",
+    "papers": [
+     {
+      "title": "Lithium-ion battery measurements shape learning, and learning shapes their predictive value",
+      "url": "https://arxiv.org/abs/2612.49080",
+      "published": "2026-12-30T18:41:04+00:00",
+      "source": "arXiv",
+      "authors": [
+       "Yuyang Wu",
+       "Aiping Jiang"
+      ],
+      "abstract": "Testing lithium-ion batteries is costly and time-consuming, often leaving researchers with too few independent samples to train machine learning models. With limited training data, researchers can improve prediction accuracy by refining the learning algorithm or by designing experiments that yield more useful information. Yet more information does not always lead to more accurate predictions. Using battery impedance prediction as a case study, we show that physical measurements determine both how much information is available and how difficult it is for a model to use that information. In turn, the predictive value of a measurement depends on the size of the training set and how the model uses the information. We derive and empirically validate a mathematical criterion that predicts when two measurements switch from complements to substitutes or vice versa. Experimental design can therefore change the number of training samples needed to reach a given accuracy. This criterion helps researchers decide which signals to measure directly and which can be inferred reliably from other measurements.",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.49080",
+      "pdf_url": "https://arxiv.org/pdf/2612.49080v1",
+      "categories": [
+       "stat.ME"
+      ],
       "title_ko": "",
       "summary": "",
       "points": [],
